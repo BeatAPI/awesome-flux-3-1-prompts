@@ -1,0 +1,3140 @@
+{
+  "cases": [
+    {
+      "id": "yellow-auditorium-seat",
+      "slug": "yellow-auditorium-seat",
+      "model": "flux-3-1",
+      "title": "Yellow auditorium seat",
+      "category": "Masked editing",
+      "translations": {
+        "zh": {
+          "title": "礼堂座椅换黄",
+          "category": "蒙版编辑"
+        },
+        "ja": {
+          "title": "客席を黄色に",
+          "category": "マスク編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/28c6a8c4451b3b1998ebae259c5bef816b9bd49d61da46a9fe9c3e025e5e5575.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/mask-seat-out.webp",
+        "sha256": "28c6a8c4451b3b1998ebae259c5bef816b9bd49d61da46a9fe9c3e025e5e5575",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same auditorium with only the masked seat turned bright yellow."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/d26dd1d86895328bb9ddd346fc8ed3a626d7fdfb74753074e8c2f7588fee4800.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/mask-seat-in.webp",
+          "sha256": "d26dd1d86895328bb9ddd346fc8ed3a626d7fdfb74753074e8c2f7588fee4800",
+          "width": 1200,
+          "height": 800,
+          "alt": "Rows of pale blue auditorium seats seen straight on."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b225fbd7657985a85ffc82dee987153e53e0307075d74bb46d961deba731a868.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/mask-seat-mask.webp",
+          "sha256": "b225fbd7657985a85ffc82dee987153e53e0307075d74bb46d961deba731a868",
+          "width": 1200,
+          "height": 800,
+          "alt": "A binary mask highlighting a single seat in the upper-right row."
+        }
+      ],
+      "originalPrompt": "Make the seat bright yellow.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "alpine-jacket-and-beanie",
+      "slug": "alpine-jacket-and-beanie",
+      "model": "flux-3-1",
+      "title": "Alpine jacket and beanie",
+      "category": "Masked editing",
+      "translations": {
+        "zh": {
+          "title": "山地夹克与针织帽",
+          "category": "蒙版编辑"
+        },
+        "ja": {
+          "title": "登山ジャケットとニット帽",
+          "category": "マスク編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/5555f99b05b01dcbfc25dce6057c5023c0244adf9bab8621c57c7a79cc70a7a7.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/mask-jacket-out.webp",
+        "sha256": "5555f99b05b01dcbfc25dce6057c5023c0244adf9bab8621c57c7a79cc70a7a7",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same misty mountain scene with the grey beanie and corduroy jacket replaced by a burnt-orange ribbed beanie and matte-black hardshell jacket."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c99b279935d0f384f0a548c7b2af2078019ef067f1d1c8b9a6957cd7dfa8fe96.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/mask-jacket-in.webp",
+          "sha256": "c99b279935d0f384f0a548c7b2af2078019ef067f1d1c8b9a6957cd7dfa8fe96",
+          "width": 1200,
+          "height": 800,
+          "alt": "A person seen from behind wearing a grey knit beanie and mustard corduroy jacket facing misty overcast mountains."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/34cf98439865aa421c3129ca0d9f7187254109fbffbad2da5fe69137e8f87d78.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/mask-jacket-mask.webp",
+          "sha256": "34cf98439865aa421c3129ca0d9f7187254109fbffbad2da5fe69137e8f87d78",
+          "width": 1200,
+          "height": 800,
+          "alt": "A binary mask covering the person's beanie and jacket against the misty background."
+        }
+      ],
+      "originalPrompt": "Replace the grey knit beanie and mustard corduroy jacket with a tailored matte-black technical alpine Gore-Tex hardshell jacket with waterproof taped seams and a burnt-orange ribbed wool fisherman beanie, matching the misty overcast mountain light.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "cobalt-facade",
+      "slug": "cobalt-facade",
+      "model": "flux-3-1",
+      "title": "Cobalt facade",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "钴蓝色外墙",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "コバルト色の外壁",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/ab5afb91364e4ca154ec167a80e105f0a1fd6b64ecbdc1539c59f53d0fb2fcb7.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/e1a17cfe-bc40-47d9-9210-a20382858b99/e1a17cfe-bc40-47d9-9210-a20382858b99.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "ab5afb91364e4ca154ec167a80e105f0a1fd6b64ecbdc1539c59f53d0fb2fcb7",
+        "width": 800,
+        "height": 1200,
+        "alt": "The same house fronts in deep blue behind the same branches."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e68e8d5329230e00e0754e2d70ee6d931e7965bad75ad5e31e87bd2302c171f6.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/e1a17cfe-bc40-47d9-9210-a20382858b99/e1a17cfe-bc40-47d9-9210-a20382858b99-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "e68e8d5329230e00e0754e2d70ee6d931e7965bad75ad5e31e87bd2302c171f6",
+          "width": 500,
+          "height": 750,
+          "alt": "Pink house fronts with white window frames behind branches with red berries."
+        }
+      ],
+      "originalPrompt": "Change the color of the building in the background to #0f0787",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "two-tone-cow",
+      "slug": "two-tone-cow",
+      "model": "flux-3-1",
+      "title": "Two-tone cow",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "双色奶牛",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "二色の牛",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/186eb8f95b456a92c7fe8d77da504e9e4d22fc41cb69d01a3d6394b0333368b6.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/0d4e3563-b3d9-4800-946c-2ed8693d31bc/0d4e3563-b3d9-4800-946c-2ed8693d31bc.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "186eb8f95b456a92c7fe8d77da504e9e4d22fc41cb69d01a3d6394b0333368b6",
+        "width": 800,
+        "height": 1200,
+        "alt": "The same cow with pale blue-gray fur and red-orange spots."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a8205201c5cd75d63549d4e280b5777b98c05c9a96370ce279bb054d1f6a1f17.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/0d4e3563-b3d9-4800-946c-2ed8693d31bc/0d4e3563-b3d9-4800-946c-2ed8693d31bc-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "a8205201c5cd75d63549d4e280b5777b98c05c9a96370ce279bb054d1f6a1f17",
+          "width": 500,
+          "height": 750,
+          "alt": "A black and white cow grazing in a meadow in front of a forest."
+        }
+      ],
+      "originalPrompt": "Change the cow’s white fur to the color #8bc4bb and its black spots to #de4528",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "pink-jelly-spheres",
+      "slug": "pink-jelly-spheres",
+      "model": "flux-3-1",
+      "title": "Pink jelly spheres",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "粉色果冻球",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "ピンクのゼリーボール",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/63c623e0ec21d8d5e36b5fa1f2c4e9c79c0c63746192db5b6173c3e0f82059b4.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/e249cee2-4de9-494e-9638-e3986ce26442/e249cee2-4de9-494e-9638-e3986ce26442.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "63c623e0ec21d8d5e36b5fa1f2c4e9c79c0c63746192db5b6173c3e0f82059b4",
+        "width": 1200,
+        "height": 1200,
+        "alt": "The same cluster as glossy pink jelly spheres in clear film."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/8cd9acb53fd8af09f0df59a73bea08ad78bcc2f62a0ce09f004883aee69f967d.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/e249cee2-4de9-494e-9638-e3986ce26442/e249cee2-4de9-494e-9638-e3986ce26442-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "8cd9acb53fd8af09f0df59a73bea08ad78bcc2f62a0ce09f004883aee69f967d",
+          "width": 1200,
+          "height": 1200,
+          "alt": "A cluster of yellow balls with black markings, wrapped in clear film, on black."
+        }
+      ],
+      "originalPrompt": "Remove the black markings on the balls and change their texture to pink glossy jelly spheres.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "banana-lamp",
+      "slug": "banana-lamp",
+      "model": "flux-3-1",
+      "title": "Banana lamp",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "香蕉造型灯",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "バナナ形の照明",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/198ca3f7e7f1ca911f67636d02f2b8b664d465c65f6f4ed2d9f8b2012556ce3c.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/c63aa6e7-355c-42a1-a387-213210532c72/c63aa6e7-355c-42a1-a387-213210532c72.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "198ca3f7e7f1ca911f67636d02f2b8b664d465c65f6f4ed2d9f8b2012556ce3c",
+        "width": 800,
+        "height": 1200,
+        "alt": "The lamp is now a glowing banana on the same shelf."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/2a6d817f8bdd2fbe4d0df221d3e20c71a2c1018d11d7bc4fd70fed7f4113f15a.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/c63aa6e7-355c-42a1-a387-213210532c72/c63aa6e7-355c-42a1-a387-213210532c72-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "2a6d817f8bdd2fbe4d0df221d3e20c71a2c1018d11d7bc4fd70fed7f4113f15a",
+          "width": 698,
+          "height": 1046,
+          "alt": "A glowing tomato-shaped lamp on a wooden shelf beside books."
+        }
+      ],
+      "originalPrompt": "Change the Tomato to a Banana, glow",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "basket-of-kittens",
+      "slug": "basket-of-kittens",
+      "model": "flux-3-1",
+      "title": "Basket of kittens",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "一篮小猫",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "かごいっぱいの子猫",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/572c41651bc05b463103150198f0bf8881e8b022d51c5680b686c68cfb92da6f.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/fe8c41ca-7d97-4df1-bf07-3b7c48299daa/fe8c41ca-7d97-4df1-bf07-3b7c48299daa.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "572c41651bc05b463103150198f0bf8881e8b022d51c5680b686c68cfb92da6f",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same basket filled with kittens in gray, white, ginger, black and calico."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/732f2d265584a0087d94b8d9ffe6f123706878f71570aa672fa4e1cbef09ea38.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/fe8c41ca-7d97-4df1-bf07-3b7c48299daa/fe8c41ca-7d97-4df1-bf07-3b7c48299daa-input_image_1.jpg?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "732f2d265584a0087d94b8d9ffe6f123706878f71570aa672fa4e1cbef09ea38",
+          "width": 1200,
+          "height": 800,
+          "alt": "A gray kitten peeking over the rim of a wicker basket."
+        }
+      ],
+      "originalPrompt": "Fill the basket with kittens in different colors, arranged naturally.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "blue-paper-lantern",
+      "slug": "blue-paper-lantern",
+      "model": "flux-3-1",
+      "title": "Blue paper lantern",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "蓝色纸灯笼",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "青い紙灯籠",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/ce1cdb0b514149d9fd55347c3fc2e8eb8fb5cd2018223e5e0700a9b4d2d96047.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/ef76075a-8001-48e9-b242-4e12d52cfb28/ef76075a-8001-48e9-b242-4e12d52cfb28.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "ce1cdb0b514149d9fd55347c3fc2e8eb8fb5cd2018223e5e0700a9b4d2d96047",
+        "width": 1200,
+        "height": 900,
+        "alt": "The same scene with the lantern and the lights glowing blue."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/3a1aeadeb4aca8bc3f81e0bb3eb71677da658ccdc44c9e57665013339c37eade.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/ef76075a-8001-48e9-b242-4e12d52cfb28/ef76075a-8001-48e9-b242-4e12d52cfb28-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "3a1aeadeb4aca8bc3f81e0bb3eb71677da658ccdc44c9e57665013339c37eade",
+          "width": 1200,
+          "height": 900,
+          "alt": "Hands reaching toward a glowing paper lantern at night."
+        }
+      ],
+      "originalPrompt": "Change the lights to #3464eb",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "chocolate-roman-coins",
+      "slug": "chocolate-roman-coins",
+      "model": "flux-3-1",
+      "title": "Chocolate Roman coins",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "巧克力罗马硬币",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "ローマ硬貨のチョコ",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/d6e6958b85c157040e529e7517e82fe783eeeb6aa959e4fbacc1cac83d78d523.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/6ac7923d-0646-4e7d-ba2d-9d5347591da0/6ac7923d-0646-4e7d-ba2d-9d5347591da0.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "d6e6958b85c157040e529e7517e82fe783eeeb6aa959e4fbacc1cac83d78d523",
+        "width": 1200,
+        "height": 664,
+        "alt": "The same two coin faces as chocolate coins."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/f827fbb23710ddb9d502fddbd745784419ee8813c65a5a9aac15af98a1e34ac8.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/6ac7923d-0646-4e7d-ba2d-9d5347591da0/6ac7923d-0646-4e7d-ba2d-9d5347591da0-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "f827fbb23710ddb9d502fddbd745784419ee8813c65a5a9aac15af98a1e34ac8",
+          "width": 680,
+          "height": 378,
+          "alt": "The front and back of a gold Roman coin on gray."
+        }
+      ],
+      "originalPrompt": "make it look like a chocolate coins",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "purple-knit-blanket",
+      "slug": "purple-knit-blanket",
+      "model": "flux-3-1",
+      "title": "Purple knit blanket",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "紫色针织毯",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "紫色のニットブランケット",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/7868bd2e7396cdf4b18e626f916ae19236d5f30879d7a770cffa4979807291cf.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/483a141c-4e6e-48c0-97aa-1f4f002c6370/483a141c-4e6e-48c0-97aa-1f4f002c6370.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "7868bd2e7396cdf4b18e626f916ae19236d5f30879d7a770cffa4979807291cf",
+        "width": 1200,
+        "height": 1200,
+        "alt": "A folded purple blanket in the same knit on white."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/426c7189cc863eb433a2d958c3596832ab910e40213380559bddfa3513b2fbbd.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/483a141c-4e6e-48c0-97aa-1f4f002c6370/483a141c-4e6e-48c0-97aa-1f4f002c6370-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "426c7189cc863eb433a2d958c3596832ab910e40213380559bddfa3513b2fbbd",
+          "width": 1200,
+          "height": 1200,
+          "alt": "A close-up of a chunky purple knit."
+        }
+      ],
+      "originalPrompt": "Create a blanket using the exact texture from the uploaded image, photographed in a clean studio setup.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "tripod-lamp-in-a-living-room",
+      "slug": "tripod-lamp-in-a-living-room",
+      "model": "flux-3-1",
+      "title": "Tripod lamp in a living room",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "把三脚落地灯放进客厅",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "リビングに三脚ランプを配置",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/8cddfcc78c3d1135228a91547e4c34befcfff074080e96695c5829c2e30c6ed3.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/ref-lamp-out.webp",
+        "sha256": "8cddfcc78c3d1135228a91547e4c34befcfff074080e96695c5829c2e30c6ed3",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same living room with the tripod floor lamp standing naturally between the bench and the desk."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/fca80409c482881ada93a595350c6dc04d367f2e80b5c24ae9c1c620389bfde3.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/ref-lamp-1.webp",
+          "sha256": "fca80409c482881ada93a595350c6dc04d367f2e80b5c24ae9c1c620389bfde3",
+          "width": 640,
+          "height": 427,
+          "alt": "A bright living room with a sofa, bench and desk beside tall windows."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/00301ab61fd0fa151fda53a21c82ed315f3d4bb4fd50385b92783b2bc1e2e883.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/ref-lamp-2.webp",
+          "sha256": "00301ab61fd0fa151fda53a21c82ed315f3d4bb4fd50385b92783b2bc1e2e883",
+          "width": 640,
+          "height": 853,
+          "alt": "A sculptural tripod floor lamp with a drum shade."
+        }
+      ],
+      "originalPrompt": "Place the floor lamp from image 2 in the room from image 1, on the floor between the bench and the desk.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "bedroom-palette-transfer",
+      "slug": "bedroom-palette-transfer",
+      "model": "flux-3-1",
+      "title": "Bedroom palette transfer",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "卧室配色迁移",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "寝室の配色を置換",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/10133d39ef0f49db90b714afa17e0e6201338385c27fd331aff923eb2ed683e3.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3ef7833c-15b4-401f-9499-622556633f1f/3ef7833c-15b4-401f-9499-622556633f1f.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "10133d39ef0f49db90b714afa17e0e6201338385c27fd331aff923eb2ed683e3",
+        "width": 800,
+        "height": 1200,
+        "alt": "The same bedroom in magenta, lime green and deep blue."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/9b3e584abd19249ac149b9797ca58ae978c469037166ebc063812d8c18529f28.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3ef7833c-15b4-401f-9499-622556633f1f/3ef7833c-15b4-401f-9499-622556633f1f-input_image_1.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "9b3e584abd19249ac149b9797ca58ae978c469037166ebc063812d8c18529f28",
+          "width": 320,
+          "height": 480,
+          "alt": "A bedroom with a green duvet under a sloped ceiling."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/4de15490ec8e0d976ee403a1393f0bebaf77a3342ea67943b23499df0ee71485.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3ef7833c-15b4-401f-9499-622556633f1f/3ef7833c-15b4-401f-9499-622556633f1f-input_image_2.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "4de15490ec8e0d976ee403a1393f0bebaf77a3342ea67943b23499df0ee71485",
+          "width": 320,
+          "height": 181,
+          "alt": "A palette of magenta, lime green and deep blue."
+        }
+      ],
+      "originalPrompt": "Recolor the Room with the Colors from Image 2",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "alpaca-in-a-bubble-bath",
+      "slug": "alpaca-in-a-bubble-bath",
+      "model": "flux-3-1",
+      "title": "Alpaca in a bubble bath",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "泡泡浴里的羊驼",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "泡風呂のアルパカ",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/252a6cf8e5643aade910702ee40d287c249f848986cb41de308a6c4338044698.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/b1b2fcad-8c73-406c-86b8-7d852b0ce571/b1b2fcad-8c73-406c-86b8-7d852b0ce571.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "252a6cf8e5643aade910702ee40d287c249f848986cb41de308a6c4338044698",
+        "width": 1200,
+        "height": 800,
+        "alt": "An alpaca in the bubble-filled clawfoot tub with a rubber duck on its head."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/2fcb64e1ed851650709adedb19d77780f7f922f474ac1f4bf372e8e0dce70b1a.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/b1b2fcad-8c73-406c-86b8-7d852b0ce571/b1b2fcad-8c73-406c-86b8-7d852b0ce571-input_image_1.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "2fcb64e1ed851650709adedb19d77780f7f922f474ac1f4bf372e8e0dce70b1a",
+          "width": 320,
+          "height": 214,
+          "alt": "An empty bathroom with a clawfoot tub and a patterned rug."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/6d72e635892dbcfd96164659c70461b280d568eba53ba2e107c44145f7dbbd26.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/b1b2fcad-8c73-406c-86b8-7d852b0ce571/b1b2fcad-8c73-406c-86b8-7d852b0ce571-input_image_2.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "6d72e635892dbcfd96164659c70461b280d568eba53ba2e107c44145f7dbbd26",
+          "width": 320,
+          "height": 400,
+          "alt": "Two alpacas in a field."
+        }
+      ],
+      "originalPrompt": "Take the animal from image 2 and place it naturally inside the bathtub from image 1. Fill the tub with water and bubbles, and add a rubber duck on the animal’s head.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "watermelon-fruit-bowl",
+      "slug": "watermelon-fruit-bowl",
+      "model": "flux-3-1",
+      "title": "Watermelon fruit bowl",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "西瓜皮水果碗",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "スイカの器のフルーツ",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/aaee11a4c45f60c0191fb6ef7b965d644769e50299a849a01ef1e24fa4e3cef6.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/a79a537e-2748-416c-84e6-26301bb62bd8/a79a537e-2748-416c-84e6-26301bb62bd8.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "aaee11a4c45f60c0191fb6ef7b965d644769e50299a849a01ef1e24fa4e3cef6",
+        "width": 800,
+        "height": 1200,
+        "alt": "A bowl of watermelon rind filled with strawberries, kiwi halves and blueberries."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/12e165d3236f1bb562de233da0935dd7c72214d03e3e7364c85197026accbfc5.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/a79a537e-2748-416c-84e6-26301bb62bd8/a79a537e-2748-416c-84e6-26301bb62bd8-input_image_1.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "12e165d3236f1bb562de233da0935dd7c72214d03e3e7364c85197026accbfc5",
+          "width": 320,
+          "height": 480,
+          "alt": "A whole watermelon."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/ecbbfd0a9e336b0cd7370293f94f7d9bc44eb83b0ffe57d905090db088801e53.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/a79a537e-2748-416c-84e6-26301bb62bd8/a79a537e-2748-416c-84e6-26301bb62bd8-input_image_2.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "ecbbfd0a9e336b0cd7370293f94f7d9bc44eb83b0ffe57d905090db088801e53",
+          "width": 320,
+          "height": 208,
+          "alt": "A strawberry."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/079aae73b032448ddeb488f143b7715e61233535bb8094659461238c95d553f6.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/a79a537e-2748-416c-84e6-26301bb62bd8/a79a537e-2748-416c-84e6-26301bb62bd8-input_image_3.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "079aae73b032448ddeb488f143b7715e61233535bb8094659461238c95d553f6",
+          "width": 320,
+          "height": 213,
+          "alt": "Half a kiwi."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/1b6a6c32a1d03813e0dafb0d5a27c0e91d96460a6001a9362a14ac1b21c9062b.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/a79a537e-2748-416c-84e6-26301bb62bd8/a79a537e-2748-416c-84e6-26301bb62bd8-input_image_4.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "1b6a6c32a1d03813e0dafb0d5a27c0e91d96460a6001a9362a14ac1b21c9062b",
+          "width": 320,
+          "height": 479,
+          "alt": "A sprig of blueberries held between two fingers."
+        }
+      ],
+      "originalPrompt": "a bowl made of the object in image 1 filled with the objects in image2, image3 and image4",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "four-texture-handbag",
+      "slug": "four-texture-handbag",
+      "model": "flux-3-1",
+      "title": "Four-texture handbag",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "四种纹理拼接手袋",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "四つの質感のハンドバッグ",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/865c66d25cbf98b15059302ffa6dd52a427ea154c2e34b67d92e133be4a18660.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3efda951-0bf0-46e0-a514-b48f2dab6a94/3efda951-0bf0-46e0-a514-b48f2dab6a94.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "865c66d25cbf98b15059302ffa6dd52a427ea154c2e34b67d92e133be4a18660",
+        "width": 1200,
+        "height": 1200,
+        "alt": "A handbag made of four panels: two snakeskins, leopard print and parrot feathers."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/77083a6d3509f09f2700aa4cb9a9748d86dff711fc65be9dffd9f57aa97ae1b9.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3efda951-0bf0-46e0-a514-b48f2dab6a94/3efda951-0bf0-46e0-a514-b48f2dab6a94-input_image_1.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "77083a6d3509f09f2700aa4cb9a9748d86dff711fc65be9dffd9f57aa97ae1b9",
+          "width": 320,
+          "height": 320,
+          "alt": "Green snakeskin with a golden sheen."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c7255d84a4a0cf94d8f080048af498b6cf92b822493ede5ef0c6f981da32a9a3.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3efda951-0bf0-46e0-a514-b48f2dab6a94/3efda951-0bf0-46e0-a514-b48f2dab6a94-input_image_2.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "c7255d84a4a0cf94d8f080048af498b6cf92b822493ede5ef0c6f981da32a9a3",
+          "width": 320,
+          "height": 320,
+          "alt": "Dark green snakeskin."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/354d7455f5190b3f7d5e70dd8aa2eed61ca01ab8db31c52f6092c36e936cf323.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3efda951-0bf0-46e0-a514-b48f2dab6a94/3efda951-0bf0-46e0-a514-b48f2dab6a94-input_image_3.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "354d7455f5190b3f7d5e70dd8aa2eed61ca01ab8db31c52f6092c36e936cf323",
+          "width": 320,
+          "height": 320,
+          "alt": "Leopard-print fur."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/81f2d846f387323715c32bf8b256ecd18b29ace231e769f2d8ba580fa9cddcd6.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/3efda951-0bf0-46e0-a514-b48f2dab6a94/3efda951-0bf0-46e0-a514-b48f2dab6a94-input_image_4.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "81f2d846f387323715c32bf8b256ecd18b29ace231e769f2d8ba580fa9cddcd6",
+          "width": 320,
+          "height": 320,
+          "alt": "Rainbow parrot feathers."
+        }
+      ],
+      "originalPrompt": "Use all of the textures and assemble them into a fashionable bag on a studio background.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "whale-in-a-glass-vase",
+      "slug": "whale-in-a-glass-vase",
+      "model": "flux-3-1",
+      "title": "Whale in a glass vase",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "玻璃花瓶里的鲸",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "ガラスの花瓶に浮かぶクジラ",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b3a4f84ebf7337ba999d02f5b4e3118fdb1ba5c9ab920f96af9bd9c067ca5d01.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/2eb9f0a1-e312-44e9-a1a8-59dcee634d2e/2eb9f0a1-e312-44e9-a1a8-59dcee634d2e.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "b3a4f84ebf7337ba999d02f5b4e3118fdb1ba5c9ab920f96af9bd9c067ca5d01",
+        "width": 1200,
+        "height": 960,
+        "alt": "The vase as clear glass filled with water, with the whale inside."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/4129da0846bd92c05244843b605b9b630a76b03784c9fe3d02902e16a3b9b53f.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/2eb9f0a1-e312-44e9-a1a8-59dcee634d2e/2eb9f0a1-e312-44e9-a1a8-59dcee634d2e-input_image_1.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "4129da0846bd92c05244843b605b9b630a76b03784c9fe3d02902e16a3b9b53f",
+          "width": 320,
+          "height": 256,
+          "alt": "A blue patterned whale figurine."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/03b1e1953cb10d5694056f45ddba2ca5b9d4f63e6cfb8e679c9f893e3efd4fa8.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/2eb9f0a1-e312-44e9-a1a8-59dcee634d2e/2eb9f0a1-e312-44e9-a1a8-59dcee634d2e-input_image_2.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "03b1e1953cb10d5694056f45ddba2ca5b9d4f63e6cfb8e679c9f893e3efd4fa8",
+          "width": 320,
+          "height": 440,
+          "alt": "A speckled round ceramic vase."
+        }
+      ],
+      "originalPrompt": "make image 2 transparent and add water inside , fit image 1 into the Vase in image 2",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "coffee-foam-symbol",
+      "slug": "coffee-foam-symbol",
+      "model": "flux-3-1",
+      "title": "Coffee foam symbol",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "咖啡奶泡图案",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "コーヒーフォームの模様",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/d41eb3cadb989edf8f7c8382be6057221763e05cd98492514a3aff8b0e22c180.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/1a8d0b09-559f-4220-979c-4b1dbdc78209/1a8d0b09-559f-4220-979c-4b1dbdc78209.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "d41eb3cadb989edf8f7c8382be6057221763e05cd98492514a3aff8b0e22c180",
+        "width": 1200,
+        "height": 1200,
+        "alt": "The same coffee with a loading spinner in its foam."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/8d595ce9dbb9c938a9634f35f9b556669d4bacf51ec6761b4cd99433ac86d944.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/1a8d0b09-559f-4220-979c-4b1dbdc78209/1a8d0b09-559f-4220-979c-4b1dbdc78209-input_image_1.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "8d595ce9dbb9c938a9634f35f9b556669d4bacf51ec6761b4cd99433ac86d944",
+          "width": 320,
+          "height": 320,
+          "alt": "A cup of coffee on a saucer against red, seen from above."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c1e07b1829a64c0927f7988c91dcbb3eb848bd3f0a19578088c186c7811d9ea5.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/1a8d0b09-559f-4220-979c-4b1dbdc78209/1a8d0b09-559f-4220-979c-4b1dbdc78209-input_image_2.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "c1e07b1829a64c0927f7988c91dcbb3eb848bd3f0a19578088c186c7811d9ea5",
+          "width": 320,
+          "height": 320,
+          "alt": "A gray loading spinner."
+        }
+      ],
+      "originalPrompt": "Change the dots on the coffee so they match the symbol from the second image.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "fog-over-an-autumn-road",
+      "slug": "fog-over-an-autumn-road",
+      "model": "flux-3-1",
+      "title": "Fog over an autumn road",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "秋日公路的晨雾",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "秋の道路に朝霧",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e4818a1c7d51b32bac6f92b07a399a86b22d6ea6583e46343695c943fe873b3f.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-fog-out.webp",
+        "sha256": "e4818a1c7d51b32bac6f92b07a399a86b22d6ea6583e46343695c943fe873b3f",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same road and autumn trees wrapped in dense morning fog."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/9c951466b2545a7cf2385585e5f02f0afceb68f5205fbad2040024b5d78d4417.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-fog-in.webp",
+          "sha256": "9c951466b2545a7cf2385585e5f02f0afceb68f5205fbad2040024b5d78d4417",
+          "width": 1200,
+          "height": 800,
+          "alt": "A straight asphalt road running through bright autumn trees."
+        }
+      ],
+      "originalPrompt": "Make it a foggy morning.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "alley-after-dark",
+      "slug": "alley-after-dark",
+      "model": "flux-3-1",
+      "title": "Alley after dark",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "小巷入夜",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "夜の路地",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/6fcbfa21983f290a48041f57396441f9f9d64b7fa49bbd7de1de748082fc470a.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-night-out.webp",
+        "sha256": "6fcbfa21983f290a48041f57396441f9f9d64b7fa49bbd7de1de748082fc470a",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same alley at night with a glowing street lamp and warm lit windows."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/cd469477139df486febc07f966a78139f70bf99806f70cde7cd261438e74cdd7.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-night-in.webp",
+          "sha256": "cd469477139df486febc07f966a78139f70bf99806f70cde7cd261438e74cdd7",
+          "width": 1200,
+          "height": 800,
+          "alt": "A narrow cobblestone alley lined with pastel houses in daylight."
+        }
+      ],
+      "originalPrompt": "Make it night, with the street lamp and the windows lit.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "winter-cabin",
+      "slug": "winter-cabin",
+      "model": "flux-3-1",
+      "title": "Winter cabin",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "木屋换上冬景",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "冬景色の山小屋",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/acbef733dcfc34d3c60ef86a4e642deef51a9dcd8cbbce5c17931b2b107df0c9.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/080d96ae-6fd3-4f03-b832-258f6b1b7524/080d96ae-6fd3-4f03-b832-258f6b1b7524.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "acbef733dcfc34d3c60ef86a4e642deef51a9dcd8cbbce5c17931b2b107df0c9",
+        "width": 1200,
+        "height": 680,
+        "alt": "The same cabin and fir trees under fresh snow."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e3d87982bb654203bd655c90bc4f881b5074852173707b5d360a2975812adf2d.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/080d96ae-6fd3-4f03-b832-258f6b1b7524/080d96ae-6fd3-4f03-b832-258f6b1b7524-input_image_1.png?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "e3d87982bb654203bd655c90bc4f881b5074852173707b5d360a2975812adf2d",
+          "width": 1200,
+          "height": 680,
+          "alt": "A small wooden cabin among dense green fir trees."
+        }
+      ],
+      "originalPrompt": "Change this to Winter",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "cocoa-with-whipped-cream",
+      "slug": "cocoa-with-whipped-cream",
+      "model": "flux-3-1",
+      "title": "Cocoa with whipped cream",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "奶油热可可",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "ホイップクリーム入りココア",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e203b818e0abfa813540feacf7a1ca4e6ecbdc9bb50d2439be5c8bd9578996ea.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/4993dc4d-6da2-4c16-ac84-6c0224986eec/4993dc4d-6da2-4c16-ac84-6c0224986eec.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "e203b818e0abfa813540feacf7a1ca4e6ecbdc9bb50d2439be5c8bd9578996ea",
+        "width": 1200,
+        "height": 800,
+        "alt": "The strainer is gone and the same glass holds hot cocoa with whipped cream, in the same light and setting."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/65f5fd96d4a835a209916d8febbe142615e87a270b145e07314bd13c7d19bff6.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/4993dc4d-6da2-4c16-ac84-6c0224986eec/4993dc4d-6da2-4c16-ac84-6c0224986eec-input_image_1.jpg?width=1200&resize=contain&quality=75&format=webp",
+          "sha256": "65f5fd96d4a835a209916d8febbe142615e87a270b145e07314bd13c7d19bff6",
+          "width": 1200,
+          "height": 800,
+          "alt": "A glass of green tea with a metal tea strainer resting on its rim, in sunlight in front of green bokeh."
+        }
+      ],
+      "originalPrompt": "Remove the tea strainer from the image and change the tea into hot cocoa with whipped cream on top.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "autumn-road-in-oil-paint",
+      "slug": "autumn-road-in-oil-paint",
+      "model": "flux-3-1",
+      "title": "Autumn road in oil paint",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "油画风秋日公路",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "油彩に変えた秋の道",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/54a20a6cc4735d20a1eda41c8a14c55797d8000cfdc98bebfbb5e5a84a4e636b.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/style-vangogh-out.webp",
+        "sha256": "54a20a6cc4735d20a1eda41c8a14c55797d8000cfdc98bebfbb5e5a84a4e636b",
+        "width": 1200,
+        "height": 800,
+        "alt": "The autumn road rendered in thick, swirling post-impressionist oil brushwork."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/2058de4925eecfd574ea4589e146b808baa1b894fe09bbb2bb066fa235e5fc95.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/style-vangogh-1.webp",
+          "sha256": "2058de4925eecfd574ea4589e146b808baa1b894fe09bbb2bb066fa235e5fc95",
+          "width": 640,
+          "height": 427,
+          "alt": "A straight road lined with autumn trees."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a28ae55520da077558f4b6083e08898947a884ecf162097db825530b7dc80f97.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/style-vangogh-2.webp",
+          "sha256": "a28ae55520da077558f4b6083e08898947a884ecf162097db825530b7dc80f97",
+          "width": 640,
+          "height": 511,
+          "alt": "A post-impressionist oil painting of trees with swirling brushwork."
+        }
+      ],
+      "originalPrompt": "Render image 1 in the style of image 2.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "painted-birds-on-a-wire",
+      "slug": "painted-birds-on-a-wire",
+      "model": "flux-3-1",
+      "title": "Painted birds on a wire",
+      "category": "Reference control",
+      "translations": {
+        "zh": {
+          "title": "画笔下的电线小鸟",
+          "category": "参考图控制"
+        },
+        "ja": {
+          "title": "絵画調の電線の鳥",
+          "category": "参照画像の制御"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/10dc6e4d2b82c86a2ed683068034bcc037198cee4c53c0960783e61f418933de.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/12ed08e5-6e1d-4bc7-b6d3-fc6350274b8b/12ed08e5-6e1d-4bc7-b6d3-fc6350274b8b.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "10dc6e4d2b82c86a2ed683068034bcc037198cee4c53c0960783e61f418933de",
+        "width": 1200,
+        "height": 691,
+        "alt": "The four birds on a wire, painted in the same colorful style among tropical leaves."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/859d183c45f85c3600e007d4da1d710bdd8b154e2a69bb60060a4fd14958e7f5.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/12ed08e5-6e1d-4bc7-b6d3-fc6350274b8b/12ed08e5-6e1d-4bc7-b6d3-fc6350274b8b-input_image_1.png?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "859d183c45f85c3600e007d4da1d710bdd8b154e2a69bb60060a4fd14958e7f5",
+          "width": 320,
+          "height": 184,
+          "alt": "Four birds on a wire against a blue sky."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c75800f01dceacc4baf66cb0c5491a478f11c7726990992943dce8a513e5a362.webp",
+          "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/bfl-images/alpha-channel/image2image-f31final/12ed08e5-6e1d-4bc7-b6d3-fc6350274b8b/12ed08e5-6e1d-4bc7-b6d3-fc6350274b8b-input_image_2.jpg?width=320&resize=contain&quality=75&format=webp",
+          "sha256": "c75800f01dceacc4baf66cb0c5491a478f11c7726990992943dce8a513e5a362",
+          "width": 320,
+          "height": 430,
+          "alt": "A colorful painted parrot among tropical leaves."
+        }
+      ],
+      "originalPrompt": "Image 1 in the style of image 2.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "closed-shop-window",
+      "slug": "closed-shop-window",
+      "model": "flux-3-1",
+      "title": "Closed shop window",
+      "category": "Typography",
+      "translations": {
+        "zh": {
+          "title": "橱窗招牌改字",
+          "category": "文字排版"
+        },
+        "ja": {
+          "title": "ショーウインドーの文字変更",
+          "category": "文字組み"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/cc3fec590b0f01d47cc73b059d4a0cbd2c30c70f5706ee89b1e7d95fcd819fcc.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/text-closed-out.webp",
+        "sha256": "cc3fec590b0f01d47cc73b059d4a0cbd2c30c70f5706ee89b1e7d95fcd819fcc",
+        "width": 1200,
+        "height": 800,
+        "alt": "The same shop window sign now reading Sorry WE'RE CLOSED in matching lettering and colors."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/59a528c5744d1281cc2bc62e23c8bc569a3cf4ecd8d88e5339631c40e9875dfa.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/text-closed-in.webp",
+          "sha256": "59a528c5744d1281cc2bc62e23c8bc569a3cf4ecd8d88e5339631c40e9875dfa",
+          "width": 1200,
+          "height": 800,
+          "alt": "A shop window sign reading Come in WE'RE OPEN in white and red lettering."
+        }
+      ],
+      "originalPrompt": "Change the sign to say \"Sorry WE’RE CLOSED\" in the same lettering and colors.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "translate-a-wooden-sign",
+      "slug": "translate-a-wooden-sign",
+      "model": "flux-3-1",
+      "title": "Translate a wooden sign",
+      "category": "Typography",
+      "translations": {
+        "zh": {
+          "title": "木牌译成英文",
+          "category": "文字排版"
+        },
+        "ja": {
+          "title": "木製看板を英訳",
+          "category": "文字組み"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c766201460d76c3bc6b654d47986a16593456c30a610fbc2d22da48caa65090a.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/text-open-out.webp",
+        "sha256": "c766201460d76c3bc6b654d47986a16593456c30a610fbc2d22da48caa65090a",
+        "width": 900,
+        "height": 1200,
+        "alt": "The same wooden doorway sign translated to Come in, it's OPEN in matching fonts."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e66c55b2122f197555ccaa9c2b2acf01ee71a8e27fef85baea1ac9db7c6abca3.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/text-open-in.webp",
+          "sha256": "e66c55b2122f197555ccaa9c2b2acf01ee71a8e27fef85baea1ac9db7c6abca3",
+          "width": 900,
+          "height": 1200,
+          "alt": "A wooden doorway sign reading Entrez c'est OUVERT."
+        }
+      ],
+      "originalPrompt": "Translate the sign into English: \"Come in, it's OPEN\". Keep the same fonts. Keep everything else the same.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "coffee-cup-lettering",
+      "slug": "coffee-cup-lettering",
+      "model": "flux-3-1",
+      "title": "Coffee cup lettering",
+      "category": "Typography",
+      "translations": {
+        "zh": {
+          "title": "咖啡杯改字",
+          "category": "文字排版"
+        },
+        "ja": {
+          "title": "コーヒーカップの文字",
+          "category": "文字組み"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/3c5d4aa72f354822cab2c3652c607f68fad49dea78275729eb19e0c11f2d5082.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-coffee-out.webp",
+        "sha256": "3c5d4aa72f354822cab2c3652c607f68fad49dea78275729eb19e0c11f2d5082",
+        "width": 957,
+        "height": 1200,
+        "alt": "The same espresso pour and paper cup, now printed with Black Forest Coffee Studio and handwritten SF."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c03b5a62d4346cf27baa63925eda1c8261d900ad9f7918ef927eba4dac93ddf7.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-coffee-in.webp",
+          "sha256": "c03b5a62d4346cf27baa63925eda1c8261d900ad9f7918ef927eba4dac93ddf7",
+          "width": 957,
+          "height": 1200,
+          "alt": "Espresso pouring into a white paper cup printed with Roast House Coffee Studio and handwritten oat."
+        }
+      ],
+      "originalPrompt": "Change the text on the cup to Black Forest Coffee Studio and write SF in marker below it.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "retitle-a-cocktail-poster",
+      "slug": "retitle-a-cocktail-poster",
+      "model": "flux-3-1",
+      "title": "Retitle a cocktail poster",
+      "category": "Typography",
+      "translations": {
+        "zh": {
+          "title": "鸡尾酒海报换标题",
+          "category": "文字排版"
+        },
+        "ja": {
+          "title": "カクテルポスターの見出し変更",
+          "category": "文字組み"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/03c154861c1178e083be6f0a0f056e94b56363e5e5a5f4eae92dddaeab7af507.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-paloma-out.webp",
+        "sha256": "03c154861c1178e083be6f0a0f056e94b56363e5e5a5f4eae92dddaeab7af507",
+        "width": 957,
+        "height": 1200,
+        "alt": "The same cocktail poster with the headline changed to Black Forest and the rest of the frame untouched."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/0fffc7f3885221f4ae5157732cb3255324a7f0ef086d5b0a1616f80f34ef9160.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-paloma-in.webp",
+          "sha256": "0fffc7f3885221f4ae5157732cb3255324a7f0ef086d5b0a1616f80f34ef9160",
+          "width": 957,
+          "height": 1200,
+          "alt": "A cocktail poster titled Paloma showing a tall glass with ice and a grapefruit slice on a dark bar."
+        }
+      ],
+      "originalPrompt": "Change the headline from Paloma to Black Forest, keeping the drink, lighting and recipe text unchanged.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "rewrite-a-night-billboard",
+      "slug": "rewrite-a-night-billboard",
+      "model": "flux-3-1",
+      "title": "Rewrite a night billboard",
+      "category": "Typography",
+      "translations": {
+        "zh": {
+          "title": "夜间广告牌改字",
+          "category": "文字排版"
+        },
+        "ja": {
+          "title": "夜の広告看板の文字変更",
+          "category": "文字組み"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/9fc3349df989d05975f7d6048bb68f67dbf4080bdaa8129740fc2ec4789b2620.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-billboard-out.webp",
+        "sha256": "9fc3349df989d05975f7d6048bb68f67dbf4080bdaa8129740fc2ec4789b2620",
+        "width": 957,
+        "height": 1200,
+        "alt": "The same night billboard now reading San Francisco, AI Weekend, Dec 25 Palo Alto with a red robot icon in the center."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/d2607013b97d2d1344c26cddeaa0602f1902b0aa07313d49f453701754ca6de0.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/edit-billboard-in.webp",
+          "sha256": "d2607013b97d2d1344c26cddeaa0602f1902b0aa07313d49f453701754ca6de0",
+          "width": 957,
+          "height": 1200,
+          "alt": "A night billboard reading Los Angeles, Night Film Fest, Oct 10-12 Silver Lake in red lettering with a red star icon."
+        }
+      ],
+      "originalPrompt": "Change the billboard to read San Francisco, AI Weekend, Dec 25 Palo Alto and replace the star with a red robot.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "flamingo-pool-float",
+      "slug": "flamingo-pool-float",
+      "model": "flux-3-1",
+      "title": "Flamingo pool float",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "泳池火烈鸟浮圈",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "プールのフラミンゴ浮き輪",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/2fa5748029c76ca03d241fa13ed357bd8e5f6352a2c8b6de658b422f4223a0b7.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-01.webp",
+        "sha256": "2fa5748029c76ca03d241fa13ed357bd8e5f6352a2c8b6de658b422f4223a0b7",
+        "width": 957,
+        "height": 1200,
+        "alt": "A coral-pink inflatable flamingo now floats in the pool."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/d498c1b7c54c5f5598b1110b71041c69befe420283541c2414dc7e04e5d3058b.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-00.webp",
+          "sha256": "d498c1b7c54c5f5598b1110b71041c69befe420283541c2414dc7e04e5d3058b",
+          "width": 957,
+          "height": 1200,
+          "alt": "A white concrete pool pavilion with a glass wall, a turquoise pool and a lawn under a blue sky with wispy clouds."
+        }
+      ],
+      "originalPrompt": "Add a bright coral-pink inflatable flamingo pool float floating in the foreground of the turquoise swimming pool on the lower left, with realistic water reflections.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "teak-sun-loungers",
+      "slug": "teak-sun-loungers",
+      "model": "flux-3-1",
+      "title": "Teak sun loungers",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "柚木躺椅",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "チーク材のデッキチェア",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/1782970878032328dc6286e5f8c63669e7534ea03d58325c3cecefc4e376fd05.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-02.webp",
+        "sha256": "1782970878032328dc6286e5f8c63669e7534ea03d58325c3cecefc4e376fd05",
+        "width": 957,
+        "height": 1200,
+        "alt": "Two teak sun loungers with white cushions now stand on the lawn."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/2fa5748029c76ca03d241fa13ed357bd8e5f6352a2c8b6de658b422f4223a0b7.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-01.webp",
+          "sha256": "2fa5748029c76ca03d241fa13ed357bd8e5f6352a2c8b6de658b422f4223a0b7",
+          "width": 957,
+          "height": 1200,
+          "alt": "A coral-pink inflatable flamingo now floats in the pool."
+        }
+      ],
+      "originalPrompt": "Add two minimalist teak wood sun loungers with white cushions side by side on the sunlit lawn in the middle right, facing the pool.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "canvas-parasol",
+      "slug": "canvas-parasol",
+      "model": "flux-3-1",
+      "title": "Canvas parasol",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "帆布遮阳伞",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "キャンバスの日よけ",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/75d9de9d5dd59736eddfce532b0f0c8554713bb8ef010fe0a50389fc558e3983.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-03.webp",
+        "sha256": "75d9de9d5dd59736eddfce532b0f0c8554713bb8ef010fe0a50389fc558e3983",
+        "width": 957,
+        "height": 1200,
+        "alt": "A cream cantilevered umbrella now shades the loungers."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/1782970878032328dc6286e5f8c63669e7534ea03d58325c3cecefc4e376fd05.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-02.webp",
+          "sha256": "1782970878032328dc6286e5f8c63669e7534ea03d58325c3cecefc4e376fd05",
+          "width": 957,
+          "height": 1200,
+          "alt": "Two teak sun loungers with white cushions now stand on the lawn."
+        }
+      ],
+      "originalPrompt": "Add a large cream canvas cantilevered patio umbrella shading the two teak sun loungers on the lawn.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "terrace-dining-set",
+      "slug": "terrace-dining-set",
+      "model": "flux-3-1",
+      "title": "Terrace dining set",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "露台桌椅",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "テラスのダイニングセット",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/10981c1557351a37bc90321aad71312be9432087ae40f1a122589c0159473ff5.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-04.webp",
+        "sha256": "10981c1557351a37bc90321aad71312be9432087ae40f1a122589c0159473ff5",
+        "width": 957,
+        "height": 1200,
+        "alt": "A round white table with four black chairs now stands on the terrace under the overhang."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/75d9de9d5dd59736eddfce532b0f0c8554713bb8ef010fe0a50389fc558e3983.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-03.webp",
+          "sha256": "75d9de9d5dd59736eddfce532b0f0c8554713bb8ef010fe0a50389fc558e3983",
+          "width": 957,
+          "height": 1200,
+          "alt": "A cream cantilevered umbrella now shades the loungers."
+        }
+      ],
+      "originalPrompt": "Place a minimalist round white outdoor dining table with four slender black chairs on the shaded concrete terrace under the left overhang of the pavilion.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "terracotta-olive-planter",
+      "slug": "terracotta-olive-planter",
+      "model": "flux-3-1",
+      "title": "Terracotta olive planter",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "陶盆橄榄树",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "テラコッタ鉢のオリーブ",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b1656b5c729247fdc1320b3709fb06d3d80e5a3741974d5f9dc304c0c9b2069e.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-05.webp",
+        "sha256": "b1656b5c729247fdc1320b3709fb06d3d80e5a3741974d5f9dc304c0c9b2069e",
+        "width": 957,
+        "height": 1200,
+        "alt": "A terracotta planter with a small olive tree now stands in front of the glass wall."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/10981c1557351a37bc90321aad71312be9432087ae40f1a122589c0159473ff5.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-04.webp",
+          "sha256": "10981c1557351a37bc90321aad71312be9432087ae40f1a122589c0159473ff5",
+          "width": 957,
+          "height": 1200,
+          "alt": "A round white table with four black chairs now stands on the terrace under the overhang."
+        }
+      ],
+      "originalPrompt": "Place a large sculptural terracotta planter with a small olive tree on the concrete terrace directly in front of the center of the glass facade.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "clean-roof-fascia",
+      "slug": "clean-roof-fascia",
+      "model": "flux-3-1",
+      "title": "Clean roof fascia",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "清理屋檐污渍",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "軒先の雨染みを除去",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/8abd261247f146d57d44b994ac06000f4758ceccfadc2febf113d1bcc0c7e6a9.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-06.webp",
+        "sha256": "8abd261247f146d57d44b994ac06000f4758ceccfadc2febf113d1bcc0c7e6a9",
+        "width": 957,
+        "height": 1200,
+        "alt": "The rain stains on the white roof fascia are gone."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b1656b5c729247fdc1320b3709fb06d3d80e5a3741974d5f9dc304c0c9b2069e.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-05.webp",
+          "sha256": "b1656b5c729247fdc1320b3709fb06d3d80e5a3741974d5f9dc304c0c9b2069e",
+          "width": 957,
+          "height": 1200,
+          "alt": "A terracotta planter with a small olive tree now stands in front of the glass wall."
+        }
+      ],
+      "originalPrompt": "Clean the vertical dark rain stains off the white concrete roof fascia across the top of the pavilion so the concrete beam is clean, smooth, matte off-white.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "warm-interior-lamps",
+      "slug": "warm-interior-lamps",
+      "model": "flux-3-1",
+      "title": "Warm interior lamps",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "室内暖光",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "室内に暖色照明",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e312da0acb5d5374a88ba36a0ec74b3c5ca35f94760a3dbf5b77576865eabd1b.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-07.webp",
+        "sha256": "e312da0acb5d5374a88ba36a0ec74b3c5ca35f94760a3dbf5b77576865eabd1b",
+        "width": 957,
+        "height": 1200,
+        "alt": "Warm ceiling lights and a floor lamp now glow inside the glass-walled room."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/8abd261247f146d57d44b994ac06000f4758ceccfadc2febf113d1bcc0c7e6a9.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-06.webp",
+          "sha256": "8abd261247f146d57d44b994ac06000f4758ceccfadc2febf113d1bcc0c7e6a9",
+          "width": 957,
+          "height": 1200,
+          "alt": "The rain stains on the white roof fascia are gone."
+        }
+      ],
+      "originalPrompt": "Turn on warm glowing architectural recessed ceiling lights and a warm sculptural floor lamp inside the glass-walled room on the right so the interior glows softly behind the glass.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "pool-ladder",
+      "slug": "pool-ladder",
+      "model": "flux-3-1",
+      "title": "Pool ladder",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "泳池扶梯",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "プールのはしご",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/249bc097b597d24caa7b604a9f9cc53bfdaccda4b5558e57f2f16099ea8cc679.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-08.webp",
+        "sha256": "249bc097b597d24caa7b604a9f9cc53bfdaccda4b5558e57f2f16099ea8cc679",
+        "width": 957,
+        "height": 1200,
+        "alt": "A stainless steel ladder now leads into the pool."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e312da0acb5d5374a88ba36a0ec74b3c5ca35f94760a3dbf5b77576865eabd1b.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-07.webp",
+          "sha256": "e312da0acb5d5374a88ba36a0ec74b3c5ca35f94760a3dbf5b77576865eabd1b",
+          "width": 957,
+          "height": 1200,
+          "alt": "Warm ceiling lights and a floor lamp now glow inside the glass-walled room."
+        }
+      ],
+      "originalPrompt": "Add a sleek brushed stainless steel swimming pool ladder mounted into the white stone coping halfway along the pool edge on the left.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "dog-on-the-lawn",
+      "slug": "dog-on-the-lawn",
+      "model": "flux-3-1",
+      "title": "Dog on the lawn",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "草坪上的金毛",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "芝生のゴールデンレトリバー",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/aabe29c57c28e92b4d4f79a4c632c7a395d8d7b0914470daa0d4d2afea8c8214.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-09.webp",
+        "sha256": "aabe29c57c28e92b4d4f79a4c632c7a395d8d7b0914470daa0d4d2afea8c8214",
+        "width": 957,
+        "height": 1200,
+        "alt": "A golden retriever now lies on the shaded grass."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/249bc097b597d24caa7b604a9f9cc53bfdaccda4b5558e57f2f16099ea8cc679.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-08.webp",
+          "sha256": "249bc097b597d24caa7b604a9f9cc53bfdaccda4b5558e57f2f16099ea8cc679",
+          "width": 957,
+          "height": 1200,
+          "alt": "A stainless steel ladder now leads into the pool."
+        }
+      ],
+      "originalPrompt": "Add a golden retriever lying relaxed on the shaded grass in the lower right foreground, looking toward the pool.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "seabirds-above-the-villa",
+      "slug": "seabirds-above-the-villa",
+      "model": "flux-3-1",
+      "title": "Seabirds above the villa",
+      "category": "Sequential villa edits",
+      "translations": {
+        "zh": {
+          "title": "别墅上空的海鸟",
+          "category": "别墅连续编辑"
+        },
+        "ja": {
+          "title": "別荘の空を渡る海鳥",
+          "category": "別荘の連続編集"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "promptEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/43ed7a4db89051cb26634786108e3af37ea269abfca31942885235b7999ee0f6.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-10.webp",
+        "sha256": "43ed7a4db89051cb26634786108e3af37ea269abfca31942885235b7999ee0f6",
+        "width": 957,
+        "height": 1200,
+        "alt": "Distant white seabirds now fly in a small V high in the sky."
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/aabe29c57c28e92b4d4f79a4c632c7a395d8d7b0914470daa0d4d2afea8c8214.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/villa-09.webp",
+          "sha256": "aabe29c57c28e92b4d4f79a4c632c7a395d8d7b0914470daa0d4d2afea8c8214",
+          "width": 957,
+          "height": 1200,
+          "alt": "A golden retriever now lies on the shaded grass."
+        }
+      ],
+      "originalPrompt": "Add a small V-formation of distant white seabirds flying high in the clear blue sky on the upper right.",
+      "variant": "FLUX 3.1 Image",
+      "referenceRequirement": "included"
+    },
+    {
+      "id": "swap-a-fork-for-a-teaspoon",
+      "slug": "swap-a-fork-for-a-teaspoon",
+      "model": "flux-3-1",
+      "title": "Swap a fork for a teaspoon",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "把餐叉换成茶匙",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "フォークをティースプーンに交換",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://x.com/ohren_ai/status/2128821736762396939",
+        "author": "@ohren_ai",
+        "modelEvidenceUrl": "https://x.com/ohren_ai/status/2128821736762396939",
+        "promptEvidenceUrl": "https://x.com/ohren_ai/status/2128821736762396939"
+      },
+      "fidelity": "verbatim",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://x.com/ohren_ai/status/2128821736762396939",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/17b2d4e4091478600f60214b978871e79606f88985463c282466334dcfc2559f.webp",
+        "sourceUrl": "https://pbs.twimg.com/media/HYsYFlMasAAquhY.jpg?name=orig",
+        "sha256": "17b2d4e4091478600f60214b978871e79606f88985463c282466334dcfc2559f",
+        "width": 1200,
+        "height": 674,
+        "alt": "Swap a fork for a teaspoon — 2"
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/3649ee45325225956f2b9b2a68752af412bb2a2acae09377ae6310d98237e3dc.webp",
+          "sourceUrl": "https://pbs.twimg.com/media/HYsYFRvaYAAXA01.jpg?name=orig",
+          "sha256": "3649ee45325225956f2b9b2a68752af412bb2a2acae09377ae6310d98237e3dc",
+          "width": 1200,
+          "height": 674,
+          "alt": "Swap a fork for a teaspoon — 1"
+        }
+      ],
+      "originalPrompt": "Replace the brass fork on the linen napkin with a small polished silver teaspoon. Keep everything else in the image exactly the same.",
+      "variant": "FLUX 3.1 Image Quality",
+      "referenceRequirement": "included",
+      "settingsNote": "2K · 16:9"
+    }
+  ],
+  "showcases": [
+    {
+      "id": "city-crossing-at-4k",
+      "slug": "city-crossing-at-4k",
+      "model": "flux-3-1",
+      "title": "City crossing at 4K",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "4K 街头斑马线",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "4K の横断歩道",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/802e867ab8e8d81b46566652f67f42bb403b42a57a0d5db5614f917815c6b0f1.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/crossing-4k.webp",
+        "sha256": "802e867ab8e8d81b46566652f67f42bb403b42a57a0d5db5614f917815c6b0f1",
+        "width": 1200,
+        "height": 900,
+        "alt": "A man in a navy suit carrying a tan bag strides across a zebra crossing at a city intersection in low sun, past brick and stone buildings and a yellow taxi."
+      },
+      "references": [],
+      "additionalOutputs": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b9a3e50a28c2c025aa02b82802a8aa3206ba60277394a7dbb93f74588818b41a.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/crossing-crop-corner.webp",
+          "sha256": "b9a3e50a28c2c025aa02b82802a8aa3206ba60277394a7dbb93f74588818b41a",
+          "width": 600,
+          "height": 600,
+          "alt": "Native-resolution crop of the street corner: traffic lights, a One Way sign, a Church St sign and a lit walk signal on red brick."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/e4687617b930d9470b16fd4b750ef10a7737519ecda131242368b7ef28668f1a.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/crossing-crop-facade.webp",
+          "sha256": "e4687617b930d9470b16fd4b750ef10a7737519ecda131242368b7ef28668f1a",
+          "width": 600,
+          "height": 600,
+          "alt": "Native-resolution crop of the stone façade, its blue-reflecting windows and window air conditioners."
+        },
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a782952dc842d3935d7f698ee060191cfbb10a79a55186b92ace98a5c824109d.webp",
+          "sourceUrl": "https://bfl.ai/blog/flux-3-1/crossing-crop-bag.webp",
+          "sha256": "a782952dc842d3935d7f698ee060191cfbb10a79a55186b92ace98a5c824109d",
+          "width": 600,
+          "height": 600,
+          "alt": "Native-resolution crop of his hand holding the tan bag by its dark handles above the asphalt."
+        }
+      ],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "tweed-editorial-portrait",
+      "slug": "tweed-editorial-portrait",
+      "model": "flux-3-1",
+      "title": "Tweed editorial portrait",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "粗花呢时装人像",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "ツイードのファッション写真",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c49cc258797b2713e1a0ae8d972f2788f0b1910df35621b94b2190921e51ce93.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-portrait-editorial.webp",
+        "sha256": "c49cc258797b2713e1a0ae8d972f2788f0b1910df35621b94b2190921e51ce93",
+        "width": 957,
+        "height": 1200,
+        "alt": "An editorial portrait of a woman with freckles in a tweed blazer, denim vest and ruffled cream blouse against a muted blue-gray backdrop."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "warrior-and-green-dragon",
+      "slug": "warrior-and-green-dragon",
+      "model": "flux-3-1",
+      "title": "Warrior and green dragon",
+      "category": "Illustration and 3D",
+      "translations": {
+        "zh": {
+          "title": "武士与青龙",
+          "category": "插画与 3D"
+        },
+        "ja": {
+          "title": "戦士と緑の竜",
+          "category": "イラスト・3D"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a57feb912f26178cba51740784b78013038c431651cbf13ec56f4733d0465231.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-dragon-warrior.webp",
+        "sha256": "a57feb912f26178cba51740784b78013038c431651cbf13ec56f4733d0465231",
+        "width": 1200,
+        "height": 1200,
+        "alt": "A graphic illustration of an armored red warrior running past a coiled green dragon against a red sun disc."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "portrait-in-oils",
+      "slug": "portrait-in-oils",
+      "model": "flux-3-1",
+      "title": "Portrait in oils",
+      "category": "Illustration and 3D",
+      "translations": {
+        "zh": {
+          "title": "举杯油画肖像",
+          "category": "插画与 3D"
+        },
+        "ja": {
+          "title": "グラスを手にした油彩肖像",
+          "category": "イラスト・3D"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/eb3941368ddfdf959765ede1618955d4c72bf6c34266cf921360c4a81c867a03.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-oil-portrait.webp",
+        "sha256": "eb3941368ddfdf959765ede1618955d4c72bf6c34266cf921360c4a81c867a03",
+        "width": 795,
+        "height": 1200,
+        "alt": "An oil painting of a woman in a black sleeveless dress holding a glass of champagne."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "bay-metro-station-sign",
+      "slug": "bay-metro-station-sign",
+      "model": "flux-3-1",
+      "title": "Bay Metro station sign",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "地铁站标识",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "地下鉄駅のサイン",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/98d5654b2c609f2a5694896824733ad1552c1d997ef28325e76ca59a75604f38.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-bay-metro.webp",
+        "sha256": "98d5654b2c609f2a5694896824733ad1552c1d997ef28325e76ca59a75604f38",
+        "width": 795,
+        "height": 1200,
+        "alt": "A Bay Metro Central Station sign mounted on a white tiled facade cut by a sharp diagonal shadow."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "doorway-into-a-living-room",
+      "slug": "doorway-into-a-living-room",
+      "model": "flux-3-1",
+      "title": "Doorway into a living room",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "门框里的客厅",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "戸口から見た居間",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/bf452c6bc281d39eea7789b4f807ad8c791316ab729824e99e86bf06ff27fbbf.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-living-room.webp",
+        "sha256": "bf452c6bc281d39eea7789b4f807ad8c791316ab729824e99e86bf06ff27fbbf",
+        "width": 957,
+        "height": 1200,
+        "alt": "A minimalist warm-neutral living room framed through an open doorway, with a pleated floor lamp and low tables."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "blue-haired-bee",
+      "slug": "blue-haired-bee",
+      "model": "flux-3-1",
+      "title": "Blue-haired bee",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "蓝色绒毛蜜蜂",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "青い毛のハチ",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/823e8213f4431dd8f4088e278bd1bbf1ffeaa9c9932602c104bb6adbdc17a815.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/references-04-animals-wildlife/renders/04-animals-wildlife-029-nopup.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "823e8213f4431dd8f4088e278bd1bbf1ffeaa9c9932602c104bb6adbdc17a815",
+        "width": 957,
+        "height": 1200,
+        "alt": "An extreme close-up of a bee covered in bright blue hair."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "fresh-lime-crates",
+      "slug": "fresh-lime-crates",
+      "model": "flux-3-1",
+      "title": "Fresh lime crates",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "整箱青柠",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "木箱のライム",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/c245c352f0af9563feb45108afad2f35901c40ef9fea3a00fa2e0fa02b9083d5.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/fashion/cansave/cansave-0015-nopup.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "c245c352f0af9563feb45108afad2f35901c40ef9fea3a00fa2e0fa02b9083d5",
+        "width": 900,
+        "height": 1200,
+        "alt": "Wooden produce crates heaped with fresh green limes, seen from above."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "dew-on-a-green-leaf",
+      "slug": "dew-on-a-green-leaf",
+      "model": "flux-3-1",
+      "title": "Dew on a green leaf",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "绿叶上的水珠",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "緑の葉のしずく",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/82c540181b67315aa83384a43e33e25c7e656c54182c0a85873d6e81272f3f99.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/references-12-macro-textures/renders/12-macro-textures-004-nopup.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "82c540181b67315aa83384a43e33e25c7e656c54182c0a85873d6e81272f3f99",
+        "width": 1200,
+        "height": 900,
+        "alt": "A large bead of water resting on a green leaf."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "milk-splash-crown",
+      "slug": "milk-splash-crown",
+      "model": "flux-3-1",
+      "title": "Milk splash crown",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "牛奶飞溅皇冠",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "ミルククラウン",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/3bc9db950eeab363a91f9e9c7b86a3f5d6c3e2a504566230bfc096d1c6f82e36.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/references-12-macro-textures/renders/12-macro-textures-057-nopup.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "3bc9db950eeab363a91f9e9c7b86a3f5d6c3e2a504566230bfc096d1c6f82e36",
+        "width": 1200,
+        "height": 1200,
+        "alt": "A crown-shaped splash of milk."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "concrete-and-timber-interior",
+      "slug": "concrete-and-timber-interior",
+      "model": "flux-3-1",
+      "title": "Concrete and timber interior",
+      "category": "Photography",
+      "translations": {
+        "zh": {
+          "title": "混凝土与木质室内",
+          "category": "摄影"
+        },
+        "ja": {
+          "title": "コンクリートと木の室内",
+          "category": "写真"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/fea3d8a52485aa88d04aa06bd3f82e2824cb521702dccb27ab86ac381de6e828.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/references-02-architecture-interior/renders/02-architecture-interior-092-nopup.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "fea3d8a52485aa88d04aa06bd3f82e2824cb521702dccb27ab86ac381de6e828",
+        "width": 1200,
+        "height": 795,
+        "alt": "A modern concrete and warm wood architectural interior with floor-to-ceiling glass overlooking trees and greenery."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "coastal-village-diorama",
+      "slug": "coastal-village-diorama",
+      "model": "flux-3-1",
+      "title": "Coastal village diorama",
+      "category": "Illustration and 3D",
+      "translations": {
+        "zh": {
+          "title": "海滨村庄微缩模型",
+          "category": "插画与 3D"
+        },
+        "ja": {
+          "title": "海沿いの集落のジオラマ",
+          "category": "イラスト・3D"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/3ed390f9397a0026614cb81ac2b35a452f15f93bf77bc98f7feb0141a6caa63e.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-iso-village.webp",
+        "sha256": "3ed390f9397a0026614cb81ac2b35a452f15f93bf77bc98f7feb0141a6caa63e",
+        "width": 1200,
+        "height": 957,
+        "alt": "An isometric diorama of stone coastal houses perched on a stepped cliff above a small stone dock and blue water."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "spacecraft-above-earth",
+      "slug": "spacecraft-above-earth",
+      "model": "flux-3-1",
+      "title": "Spacecraft above Earth",
+      "category": "Illustration and 3D",
+      "translations": {
+        "zh": {
+          "title": "地球上空的飞船",
+          "category": "插画与 3D"
+        },
+        "ja": {
+          "title": "地球上空の宇宙船",
+          "category": "イラスト・3D"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/3f45c24bb150bd8a71ab8a92f09f048fceaafb2dd2858aa90f9dc36211e703b7.webp",
+        "sourceUrl": "https://bfl.ai/blog/flux-3-1/sample-spacecraft.webp",
+        "sha256": "3f45c24bb150bd8a71ab8a92f09f048fceaafb2dd2858aa90f9dc36211e703b7",
+        "width": 795,
+        "height": 1200,
+        "alt": "A weathered sci-fi spacecraft firing its thruster in orbit above the sunlit curve of Earth."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "artificial-eye-in-a-ring-box",
+      "slug": "artificial-eye-in-a-ring-box",
+      "model": "flux-3-1",
+      "title": "Artificial eye in a ring box",
+      "category": "Illustration and 3D",
+      "translations": {
+        "zh": {
+          "title": "戒指盒里的人造眼",
+          "category": "插画与 3D"
+        },
+        "ja": {
+          "title": "指輪ケースの義眼",
+          "category": "イラスト・3D"
+        }
+      },
+      "source": {
+        "url": "https://bfl.ai/blog/flux-3-1",
+        "author": "Black Forest Labs (@bfl_ai)",
+        "modelEvidenceUrl": "https://bfl.ai/blog/flux-3-1"
+      },
+      "fidelity": "official",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://bfl.ai/blog/flux-3-1",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/1f8ba70f28c95e2e6ec7cd180ff67ee80b1b5510994fc52608cc67d1c6a14785.webp",
+        "sourceUrl": "https://hjezlzicetbqrliviugj.supabase.co/storage/v1/render/image/public/references-13-surreal-conceptual/renders/13-surreal-conceptual-048-nopup.png?width=1200&resize=contain&quality=75&format=webp",
+        "sha256": "1f8ba70f28c95e2e6ec7cd180ff67ee80b1b5510994fc52608cc67d1c6a14785",
+        "width": 957,
+        "height": 1200,
+        "alt": "An artificial eye in an open ring box."
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "timing-a-flux-3-1-request",
+      "slug": "timing-a-flux-3-1-request",
+      "model": "flux-3-1",
+      "title": "Timing a FLUX 3.1 request",
+      "category": "Creator tests",
+      "translations": {
+        "zh": {
+          "title": "一次 FLUX 3.1 请求计时",
+          "category": "创作者评测"
+        },
+        "ja": {
+          "title": "FLUX 3.1 の応答時間を検証",
+          "category": "クリエイターの検証"
+        }
+      },
+      "source": {
+        "url": "https://www.reddit.com/r/euainews/comments/1ycokfp/were_getting_an_accountabiity_lab_to_fact_check/",
+        "author": "u/EveYogaTech",
+        "modelEvidenceUrl": "https://www.reddit.com/r/euainews/comments/1ycokfp/were_getting_an_accountabiity_lab_to_fact_check/"
+      },
+      "fidelity": "community-showcase",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://www.reddit.com/r/euainews/comments/1ycokfp/were_getting_an_accountabiity_lab_to_fact_check/",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b0e56408b1d0a2e1bf80466b10498a6553bae5fef71315948d00ddcf3320ca2e.webp",
+        "sourceUrl": "https://i.redd.it/0phlh42orj5i1.png",
+        "sha256": "b0e56408b1d0a2e1bf80466b10498a6553bae5fef71315948d00ddcf3320ca2e",
+        "width": 556,
+        "height": 456,
+        "alt": "Timing evidence shared by u/EveYogaTech"
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "face-swap-sample",
+      "slug": "face-swap-sample",
+      "model": "flux-3-1",
+      "title": "Face swap sample",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "换脸测试样张",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "顔の入れ替えサンプル",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://x.com/omemaksim/status/2128877467179868182",
+        "author": "@omemaksim",
+        "modelEvidenceUrl": "https://x.com/omemaksim/status/2128877467179868182"
+      },
+      "fidelity": "community-showcase",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://x.com/omemaksim/status/2128877467179868182",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a526b3d89369cfe1852b2cedd890f5b33a43f8fabf6363de21a6972b7529c66d.webp",
+        "sourceUrl": "https://pbs.twimg.com/media/HYtKCITW4AAuqSR.jpg?name=orig",
+        "sha256": "a526b3d89369cfe1852b2cedd890f5b33a43f8fabf6363de21a6972b7529c66d",
+        "width": 921,
+        "height": 1084,
+        "alt": "Face swap sample"
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "snowy-window-portrait-comparison",
+      "slug": "snowy-window-portrait-comparison",
+      "model": "flux-3-1",
+      "title": "Snowy window portrait comparison",
+      "category": "Model comparison",
+      "translations": {
+        "zh": {
+          "title": "雪窗人像模型对照",
+          "category": "跨模型对比"
+        },
+        "ja": {
+          "title": "雪の窓辺のポートレート比較",
+          "category": "モデル比較"
+        }
+      },
+      "source": {
+        "url": "https://x.com/browncatro1/status/2128841599337783600",
+        "author": "@browncatro1",
+        "modelEvidenceUrl": "https://x.com/browncatro1/status/2128841599337783600"
+      },
+      "fidelity": "community-showcase",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://x.com/browncatro1/status/2128841599337783600",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/953159dbd5d82c54c2a22e298bb01254398f28bf6d523148b10f7824a8472227.webp",
+        "sourceUrl": "https://pbs.twimg.com/media/HYspycLaEAAH3Te.jpg?name=orig",
+        "sha256": "953159dbd5d82c54c2a22e298bb01254398f28bf6d523148b10f7824a8472227",
+        "width": 1200,
+        "height": 800,
+        "alt": "Snowy window portrait comparison"
+      },
+      "references": [],
+      "models": [
+        "GPT Image 2.6 Sunburst",
+        "FLUX 3.1 Image Fast"
+      ],
+      "comparison": true,
+      "preview": true
+    },
+    {
+      "id": "garden-portrait-in-three-stages",
+      "slug": "garden-portrait-in-three-stages",
+      "model": "flux-3-1",
+      "title": "Garden portrait in three stages",
+      "category": "Instruction editing",
+      "translations": {
+        "zh": {
+          "title": "庭园人像三阶段编辑",
+          "category": "指令编辑"
+        },
+        "ja": {
+          "title": "日本庭園の人物を三段階で編集",
+          "category": "指示による編集"
+        }
+      },
+      "source": {
+        "url": "https://x.com/Zimo41650079726/status/2128657631715971469",
+        "author": "@Zimo41650079726",
+        "modelEvidenceUrl": "https://x.com/Zimo41650079726/status/2128657631715971469"
+      },
+      "fidelity": "creator-stated",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://x.com/Zimo41650079726/status/2128657631715971469",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/8b395ab5194e63cdb18f835693f5099890fdb6a73136662e6e841e68b5551ddb.webp",
+        "sourceUrl": "https://pbs.twimg.com/media/HYqC1CDbgAAdn2k.jpg?name=orig",
+        "sha256": "8b395ab5194e63cdb18f835693f5099890fdb6a73136662e6e841e68b5551ddb",
+        "width": 880,
+        "height": 1184,
+        "alt": "Garden portrait in three stages — 2"
+      },
+      "references": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/cfa1ccc969b97bbc67450df7ae81dd74dc5a4e3fe3a2b1806cd305b5649e0350.webp",
+          "sourceUrl": "https://pbs.twimg.com/media/HYqC0uhagAA96M9.jpg?name=orig",
+          "sha256": "cfa1ccc969b97bbc67450df7ae81dd74dc5a4e3fe3a2b1806cd305b5649e0350",
+          "width": 896,
+          "height": 1200,
+          "alt": "Garden portrait in three stages — 1"
+        }
+      ],
+      "additionalOutputs": [
+        {
+          "kind": "image",
+          "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/9f6721d7067bbff38492bf3c197041151ebc61c1b240435e514f20d6fc052ba7.webp",
+          "sourceUrl": "https://pbs.twimg.com/media/HYqC1VqbgAAVQAT.jpg?name=orig",
+          "sha256": "9f6721d7067bbff38492bf3c197041151ebc61c1b240435e514f20d6fc052ba7",
+          "width": 880,
+          "height": 1184,
+          "alt": "Garden portrait in three stages — 3"
+        }
+      ],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "isometric-concrete-house",
+      "slug": "isometric-concrete-house",
+      "model": "flux-3-1",
+      "title": "Isometric concrete house",
+      "category": "Illustration and 3D",
+      "translations": {
+        "zh": {
+          "title": "等距视角混凝土住宅",
+          "category": "插画与 3D"
+        },
+        "ja": {
+          "title": "コンクリート住宅のアイソメ図",
+          "category": "イラスト・3D"
+        }
+      },
+      "source": {
+        "url": "https://x.com/kostyafarber_/status/2128792979133567276",
+        "author": "@kostyafarber_",
+        "modelEvidenceUrl": "https://x.com/kostyafarber_/status/2128792979133567276"
+      },
+      "fidelity": "community-showcase",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://x.com/kostyafarber_/status/2128792979133567276",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/19df5f6559b6633df546891efb9448d79910e267ceea1d9e3bad07b475faeadb.webp",
+        "sourceUrl": "https://pbs.twimg.com/media/HYr97ZOW0AAeEPF.jpg?name=orig",
+        "sha256": "19df5f6559b6633df546891efb9448d79910e267ceea1d9e3bad07b475faeadb",
+        "width": 1024,
+        "height": 1024,
+        "alt": "Isometric concrete house"
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    },
+    {
+      "id": "fantasy-artwork-texture-crop",
+      "slug": "fantasy-artwork-texture-crop",
+      "model": "flux-3-1",
+      "title": "Fantasy artwork texture crop",
+      "category": "Creator tests",
+      "translations": {
+        "zh": {
+          "title": "奇幻插画局部纹理",
+          "category": "创作者评测"
+        },
+        "ja": {
+          "title": "ファンタジー画の質感を拡大",
+          "category": "クリエイターの検証"
+        }
+      },
+      "source": {
+        "url": "https://x.com/iswear88359/status/2128612097349042665",
+        "author": "@iswear88359",
+        "modelEvidenceUrl": "https://x.com/iswear88359/status/2128612097349042665"
+      },
+      "fidelity": "community-showcase",
+      "rights": {
+        "status": "source-published",
+        "evidence": "Original public release or creator post",
+        "evidenceUrl": "https://x.com/iswear88359/status/2128612097349042665",
+        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
+      },
+      "output": {
+        "kind": "image",
+        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a2a79061c35fa4c5aef282ded915afbad9287b48fd320f78be4d94e8d3502048.webp",
+        "sourceUrl": "https://pbs.twimg.com/media/HYpY_3mXcAAwemF.jpg?name=orig",
+        "sha256": "a2a79061c35fa4c5aef282ded915afbad9287b48fd320f78be4d94e8d3502048",
+        "width": 1104,
+        "height": 758,
+        "alt": "Fantasy artwork texture crop"
+      },
+      "references": [],
+      "models": [
+        "FLUX 3.1 Image"
+      ],
+      "comparison": false,
+      "preview": true
+    }
+  ]
+}
