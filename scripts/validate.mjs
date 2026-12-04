@@ -8,6 +8,7 @@ const get = (name) => readFileSync(resolve(root, name));
 const media = new Map();
 const sources = new Set();
 const sitePaths = new Set();
+const relatedRepositories = new Set();
 const generated = renderedFiles();
 const tags = new Set(['verbatim', 'creator-stated', 'official', 'community-showcase']);
 const seenSlugs = new Set();
@@ -46,10 +47,40 @@ for (const e of entries) {
   }
 }
 assert.equal(readdirSync(resolve(root, 'cases')).filter((n) => n.endsWith('.md')).length, entries.length);
+function checkWall(content, locale) {
+  const galleryUrl = 'https://beatapi.io' + locale + gallery + '?' + tracking;
+  assert(content.startsWith(`<p align="center"><a href="${galleryUrl}"><img src="./assets/readme-hero.webp"`));
+  const tables = [...content.matchAll(/<table>([\s\S]*?)<\/table>/g)];
+  const groups = [...Map.groupBy(entries, (entry) => entry.category).values()];
+  assert.equal(tables.length, groups.length);
+  for (const [index, group] of groups.entries()) {
+    const rows = [...tables[index][1].matchAll(/<tr>([\s\S]*?)<\/tr>/g)];
+    assert.equal(rows.length, Math.ceil(group.length / 3));
+    for (const [rowIndex, row] of rows.entries()) {
+      const cells = [...row[1].matchAll(/<td width="33%"( valign="top")?>([\s\S]*?)<\/td>/g)];
+      assert.equal(cells.length, 3);
+      for (const [column, [, align, cell]] of cells.entries()) {
+        const entry = group[rowIndex * 3 + column];
+        if (!entry) {
+          assert.equal(align, undefined);
+          assert.equal(cell, '');
+          continue;
+        }
+        const path = 'cases/' + entry.slug + '.md';
+        assert(align && cell.includes(`<a href="${path}"><img src="${entry.output.url}"`), path);
+        assert(cell.includes(`<a href="${path}"><strong>`), path);
+        assert(cell.includes(`<a href="${path}">${locale ? '提示词与输入' : 'Prompt &amp; Inputs'}</a>`), path);
+        assert(cell.includes(`href="https://beatapi.io${locale}${detail}${entry.slug}?${tracking}"`), path);
+        assert(cell.includes(`href="${entry.source.url}"`) && /<sub>[^<]+<\/sub>/.test(cell), path);
+      }
+    }
+  }
+}
 for (const [file, content] of generated) {
   assert.equal(get(file).toString(), content, 'Regenerate ' + file);
-  for (const match of content.matchAll(/\]\(([^)]+)\)/g)) {
-    const href = match[1];
+  if (file.startsWith('README')) checkWall(content, file === 'README.md' ? '' : '/zh');
+  for (const match of content.matchAll(/\]\(([^)]+)\)|<a href="([^"]+)"/g)) {
+    const href = (match[1] ?? match[2]).replaceAll('&amp;', '&');
     if (href.startsWith('#')) {
       assert(content.includes('id="' + href.slice(1) + '"'));
       continue;
@@ -59,6 +90,10 @@ for (const [file, content] of generated) {
       continue;
     }
     const url = new URL(href);
+    if (url.hostname === 'github.com') {
+      assert.match(url.pathname, /^\/BeatAPI\/awesome-[\w-]+$/);
+      relatedRepositories.add(url.href);
+    }
     if (url.hostname === 'beatapi.io') {
       assert.equal(url.search.slice(1), tracking);
       const path = url.pathname.replace(/^\/zh\//, '/');
@@ -104,6 +139,13 @@ async function batch(items, work, count = 6) {
     }),
   );
 }
+assert(relatedRepositories.size > 0, 'Missing related galleries');
+await batch(relatedRepositories, async (url) => {
+  const r = await request(url);
+  assert.equal(r.status, 200, url);
+  assert.equal(r.url, url, 'Use canonical repository URL');
+  await r.body.cancel();
+});
 await batch(media, async ([url, sha]) => {
   const r = await request(url);
   assert.equal(r.status, 200, url);
@@ -160,5 +202,5 @@ if (process.env.BEATAPI_PREVIEW) {
   );
 }
 console.log(
-  `PASS · ${entries.length} cases · ${catalog.cases.length} original prompts · ${media.size} verified WebP files · ${sources.size} sources · ${generated.size} synchronized files · ${sitePaths.size} website paths ${process.env.BEATAPI_PREVIEW ? 'HTTP verified on preview' : 'checked against catalog'}`,
+  `PASS · ${entries.length} cases · ${catalog.cases.length} original prompts · ${media.size} verified WebP files · ${sources.size} sources · ${generated.size} synchronized files · 2 three-column walls · ${relatedRepositories.size} related repositories · ${sitePaths.size} website paths ${process.env.BEATAPI_PREVIEW ? 'HTTP verified on preview' : 'checked against catalog'}`,
 );

@@ -65,14 +65,43 @@ function casePage(entry) {
   );
   return lines.join('\n');
 }
+const relatedGalleries = [
+  ['awesome-kling-image-4-0-prompts', 'Kling Image 4.0'],
+  ['awesome-seedream-5-5-prompts', 'Seedream 5.5'],
+  ['awesome-nano-banana-3-prompts', 'Nano Banana 3'],
+  ['awesome-gpt-image-2-6-prompts', 'GPT Image 2.6'],
+  ['awesome-minimax-h3-prompts', 'MiniMax H3'],
+  ['awesome-seedance-2-5-prompts', 'Seedance 2.5'],
+  ['awesome-3d-prompts', '3D Prompts'],
+  ['awesome-ai-games', 'AI Games'],
+];
+const html = (value) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+
+function caseCell(entry, cn, locale) {
+  const path = 'cases/' + entry.slug + '.md';
+  const official = entry.fidelity === 'official';
+  const author = official ? 'Black Forest Labs' : entry.source.author;
+  const platform = official ? (cn ? '官方' : 'official') : (entry.source.author.startsWith('u/') ? 'Reddit' : 'X');
+  const kind = entry.originalPrompt ? (cn ? '原始提示词' : 'original prompt') : (cn ? '作品展示' : 'showcase');
+  const tags = entry.category === 'Masked editing' ? (cn ? '输入 + 蒙版 → 结果' : 'input + mask → output') : platform + ' · ' + kind;
+  return [
+    '<td width="33%" valign="top">',
+    `<a href="${path}">${picture(entry.output, '100%')}</a><br>`,
+    `<a href="${path}"><strong>${html(label(entry, cn).title)}</strong></a><br>`,
+    `<a href="${html(entry.source.url)}">${html(author)}</a> · <a href="${path}">${cn ? '提示词与输入' : 'Prompt &amp; Inputs'}</a> · <a href="${website(locale + detail + entry.slug)}">${cn ? '官网' : 'Web'}</a><br>`,
+    `<sub>${tags}</sub>`,
+    '</td>',
+  ].join('\n');
+}
+
 function readme(cn) {
   const locale = cn ? '/zh' : '';
   const heading = cn ? 'FLUX 3.1 Image 提示词与编辑案例' : 'Awesome FLUX 3.1 Image Prompts';
   const intro = cn
-    ? `看一次局部编辑需要什么输入，改完之后保留了哪些细节。这里收录 ${entries.length} 个有出处的案例，其中 ${catalog.cases.length} 个附完整原始提示词。展开提示词，进入案例可对照参考图、蒙版与结果。`
-    : `See what goes into an edit and what survives it. Browse ${entries.length} attributed examples, including ${catalog.cases.length} with complete source prompts. Expand a prompt here or open its case to compare the inputs, masks and results.`;
+    ? `这里收录 ${entries.length} 个有出处的案例，其中 ${catalog.cases.length} 个附完整原始提示词。点击成图可查看案例；在蒙版编辑案例中，还可以对照原图、蒙版和编辑结果。`
+    : `Browse ${entries.length} attributed examples, including ${catalog.cases.length} with complete source prompts. Click an image to open its case. For masked edits, compare the source photo and mask with the result.`;
   const l = [
-    `![FLUX 3.1 Image Prompt Atlas](assets/readme-hero.webp)`,
+    `<p align="center"><a href="${website(locale + gallery)}"><img src="./assets/readme-hero.webp" alt="FLUX 3.1 Image Prompt Atlas" width="100%" /></a></p>`,
     '',
     '# ' + heading,
     '',
@@ -108,28 +137,24 @@ function readme(cn) {
       '',
       '## ' + label(group[0], cn).category,
     );
-    for (const e of group)
-      l.push(
-        '',
-        '### ' + label(e, cn).title,
-        '',
-        picture(e.output, 480),
-        '',
-        [
-          source(e),
-          '`' + e.fidelity + '`',
-          link(cn ? '输入与输出' : 'Inputs and outputs', 'cases/' + e.slug + '.md'),
-          link(cn ? '官网案例' : 'Web case', website(locale + detail + e.slug)),
-        ].join(' · '),
-        '',
-        prompt(e, cn),
-      );
+    l.push('', '<table>');
+    for (let i = 0; i < group.length; i += 3) {
+      const row = group.slice(i, i + 3);
+      l.push('<tr>', ...row.map((entry) => caseCell(entry, cn, locale)));
+      for (let n = row.length; n < 3; n++) l.push('<td width="33%"></td>');
+      l.push('</tr>');
+    }
+    l.push('</table>');
   }
   l.push(
     '',
     link(cn ? '提交案例' : 'Contribute', 'CONTRIBUTING.md') +
       ' · ' +
       link(cn ? '署名与使用权' : 'Rights and attribution', 'RIGHTS.md'),
+    '',
+    '## ' + (cn ? '更多 BeatAPI 提示词与项目画廊' : 'More BeatAPI Prompt & Coding Galleries'),
+    '',
+    ...relatedGalleries.map(([repo, title]) => '- ' + link(title, 'https://github.com/BeatAPI/' + repo)),
     '',
   );
   return l.join('\n');
