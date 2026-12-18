@@ -8,7 +8,7 @@ Source / 来源 · [@omemaksim](https://x.com/omemaksim/status/21288774671798681
 
 [BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/face-swap-sample?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
 
-<img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/a526b3d89369cfe1852b2cedd890f5b33a43f8fabf6363de21a6972b7529c66d.webp" alt="Face swap sample" width="800">
+<img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/a526b3d89369cfe1852b2cedd890f5b33a43f8fabf6363de21a6972b7529c66d.webp" alt="Face swap sample" width="800" />
 
 The source does not provide a verifiable full prompt.
 

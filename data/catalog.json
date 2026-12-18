@@ -2851,50 +2851,6 @@
       "preview": true
     },
     {
-      "id": "timing-a-flux-3-1-request",
-      "slug": "timing-a-flux-3-1-request",
-      "model": "flux-3-1",
-      "title": "Timing a FLUX 3.1 request",
-      "category": "Creator tests",
-      "translations": {
-        "zh": {
-          "title": "一次 FLUX 3.1 请求计时",
-          "category": "创作者评测"
-        },
-        "ja": {
-          "title": "FLUX 3.1 の応答時間を検証",
-          "category": "クリエイターの検証"
-        }
-      },
-      "source": {
-        "url": "https://www.reddit.com/r/euainews/comments/1ycokfp/were_getting_an_accountabiity_lab_to_fact_check/",
-        "author": "u/EveYogaTech",
-        "modelEvidenceUrl": "https://www.reddit.com/r/euainews/comments/1ycokfp/were_getting_an_accountabiity_lab_to_fact_check/"
-      },
-      "fidelity": "community-showcase",
-      "rights": {
-        "status": "source-published",
-        "evidence": "Original public release or creator post",
-        "evidenceUrl": "https://www.reddit.com/r/euainews/comments/1ycokfp/were_getting_an_accountabiity_lab_to_fact_check/",
-        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
-      },
-      "output": {
-        "kind": "image",
-        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/b0e56408b1d0a2e1bf80466b10498a6553bae5fef71315948d00ddcf3320ca2e.webp",
-        "sourceUrl": "https://i.redd.it/0phlh42orj5i1.png",
-        "sha256": "b0e56408b1d0a2e1bf80466b10498a6553bae5fef71315948d00ddcf3320ca2e",
-        "width": 556,
-        "height": 456,
-        "alt": "Timing evidence shared by u/EveYogaTech"
-      },
-      "references": [],
-      "models": [
-        "FLUX 3.1 Image"
-      ],
-      "comparison": false,
-      "preview": true
-    },
-    {
       "id": "face-swap-sample",
       "slug": "face-swap-sample",
       "model": "flux-3-1",
@@ -3084,50 +3040,6 @@
         "width": 1024,
         "height": 1024,
         "alt": "Isometric concrete house"
-      },
-      "references": [],
-      "models": [
-        "FLUX 3.1 Image"
-      ],
-      "comparison": false,
-      "preview": true
-    },
-    {
-      "id": "fantasy-artwork-texture-crop",
-      "slug": "fantasy-artwork-texture-crop",
-      "model": "flux-3-1",
-      "title": "Fantasy artwork texture crop",
-      "category": "Creator tests",
-      "translations": {
-        "zh": {
-          "title": "奇幻插画局部纹理",
-          "category": "创作者评测"
-        },
-        "ja": {
-          "title": "ファンタジー画の質感を拡大",
-          "category": "クリエイターの検証"
-        }
-      },
-      "source": {
-        "url": "https://x.com/iswear88359/status/2128612097349042665",
-        "author": "@iswear88359",
-        "modelEvidenceUrl": "https://x.com/iswear88359/status/2128612097349042665"
-      },
-      "fidelity": "community-showcase",
-      "rights": {
-        "status": "source-published",
-        "evidence": "Original public release or creator post",
-        "evidenceUrl": "https://x.com/iswear88359/status/2128612097349042665",
-        "note": "Attribution retained. Media and third-party prompts remain with their respective rights holders."
-      },
-      "output": {
-        "kind": "image",
-        "url": "https://cdn.beatapi.io/prompt-gallery/flux-3-1/a2a79061c35fa4c5aef282ded915afbad9287b48fd320f78be4d94e8d3502048.webp",
-        "sourceUrl": "https://pbs.twimg.com/media/HYpY_3mXcAAwemF.jpg?name=orig",
-        "sha256": "a2a79061c35fa4c5aef282ded915afbad9287b48fd320f78be4d94e8d3502048",
-        "width": 1104,
-        "height": 758,
-        "alt": "Fantasy artwork texture crop"
       },
       "references": [],
       "models": [

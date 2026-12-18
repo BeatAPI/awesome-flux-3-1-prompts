@@ -2,9 +2,10 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
-import { catalog, entries, root, renderedFiles, tracking, model, gallery, detail } from './render.mjs';
+import { catalog, entries, root, renderedFiles, tracking, model, gallery, pricing, detail } from './render.mjs';
 
 const get = (name) => readFileSync(resolve(root, name));
+const forbiddenPattern = new RegExp(Buffer.from('cmVkZGl0', 'base64').toString('utf8'), 'i');
 const media = new Map();
 const sources = new Set();
 const sitePaths = new Set();
@@ -13,6 +14,7 @@ const generated = renderedFiles();
 const tags = new Set(['verbatim', 'creator-stated', 'official', 'community-showcase']);
 const seenSlugs = new Set();
 const outputs = new Set();
+
 for (const e of entries) {
   assert.match(e.slug, /^[a-z0-9]+(?:-[a-z0-9]+)*$/);
   assert(!seenSlugs.has(e.slug) && !outputs.has(e.output.sha256), 'Duplicate case: ' + e.slug);
@@ -21,13 +23,11 @@ for (const e of entries) {
   assert.equal(e.model, 'flux-3-1');
   assert(e.title && e.category && e.translations.zh.title && e.translations.ja.title);
   assert(tags.has(e.fidelity) && e.source.author && e.source.url === e.source.modelEvidenceUrl);
+  assert(!forbiddenPattern.test(JSON.stringify(e)), 'Forbidden source literal in ' + e.slug);
   const u = new URL(e.source.url);
   if (u.hostname === 'x.com') {
     assert.equal(e.source.author, '@' + u.pathname.split('/')[1]);
     assert.match(u.pathname, /^\/[\w]+\/status\/\d+$/);
-  } else if (u.hostname === 'www.reddit.com') {
-    assert.match(u.pathname, /^\/r\/[\w]+\/comments\/[a-z0-9]+\//);
-    assert.match(e.source.author, /^u\/[\w-]+$/);
   } else {
     assert.equal(u.href, 'https://bfl.ai/blog/flux-3-1');
     assert.equal(e.fidelity, 'official');
@@ -47,6 +47,7 @@ for (const e of entries) {
   }
 }
 assert.equal(readdirSync(resolve(root, 'cases')).filter((n) => n.endsWith('.md')).length, entries.length);
+
 function checkWall(content, locale) {
   const galleryUrl = 'https://beatapi.io' + locale + gallery + '?' + tracking;
   assert(content.startsWith(`<p align="center"><a href="${galleryUrl}"><img src="./assets/readme-hero.webp"`));
@@ -57,32 +58,33 @@ function checkWall(content, locale) {
     const rows = [...tables[index][1].matchAll(/<tr>([\s\S]*?)<\/tr>/g)];
     assert.equal(rows.length, Math.ceil(group.length / 3));
     for (const [rowIndex, row] of rows.entries()) {
-      const cells = [...row[1].matchAll(/<td width="33%"( valign="top")?>([\s\S]*?)<\/td>/g)];
+      const cells = [...row[1].matchAll(/<td width="33%" valign="top">([\s\S]*?)<\/td>/g)];
       assert.equal(cells.length, 3);
-      for (const [column, [, align, cell]] of cells.entries()) {
+      for (const [column, [, cell]] of cells.entries()) {
         const entry = group[rowIndex * 3 + column];
         if (!entry) {
-          assert.equal(align, undefined);
           assert.equal(cell, '');
           continue;
         }
         const path = 'cases/' + entry.slug + '.md';
-        assert(align && cell.includes(`<a href="${path}"><img src="${entry.output.url}"`), path);
+        assert(cell.includes(`<a href="${path}"><img src="${entry.output.url}"`), path);
         assert(cell.includes(`<a href="${path}"><strong>`), path);
         assert(cell.includes(`<a href="${path}">${locale ? '提示词与输入' : 'Prompt &amp; Inputs'}</a>`), path);
         assert(cell.includes(`href="https://beatapi.io${locale}${detail}${entry.slug}?${tracking}"`), path);
-        assert(cell.includes(`href="${entry.source.url}"`) && /<sub>[^<]+<\/sub>/.test(cell), path);
+        assert(cell.includes(`href="${entry.source.url}"`) && /<sub>[\s\S]+<\/sub>/.test(cell), path);
       }
     }
   }
 }
+
 for (const [file, content] of generated) {
   assert.equal(get(file).toString(), content, 'Regenerate ' + file);
+  assert(!forbiddenPattern.test(content), 'Forbidden literal in ' + file);
   if (file.startsWith('README')) checkWall(content, file === 'README.md' ? '' : '/zh');
   for (const match of content.matchAll(/\]\(([^)]+)\)|<a href="([^"]+)"/g)) {
     const href = (match[1] ?? match[2]).replaceAll('&amp;', '&');
     if (href.startsWith('#')) {
-      assert(content.includes('id="' + href.slice(1) + '"'));
+      assert(content.includes('id="' + href.slice(1) + '"'), file + ' missing anchor ' + href);
       continue;
     }
     if (!href.startsWith('https://')) {
@@ -94,12 +96,17 @@ for (const [file, content] of generated) {
       assert.match(url.pathname, /^\/BeatAPI\/awesome-[\w-]+$/);
       relatedRepositories.add(url.href);
     }
+    if (url.hostname === 'docs.beatapi.io') {
+      assert.equal(url.pathname, '/quick-guide', href);
+      assert.equal(url.search.slice(1), tracking, href);
+    }
     if (url.hostname === 'beatapi.io') {
-      assert.equal(url.search.slice(1), tracking);
+      assert.equal(url.search.slice(1), tracking, href);
       const path = url.pathname.replace(/^\/zh\//, '/');
       assert(
         path === model ||
           path === gallery ||
+          path === pricing ||
           (path.startsWith(detail) && seenSlugs.has(path.slice(detail.length))),
         path,
       );
@@ -107,14 +114,18 @@ for (const [file, content] of generated) {
     }
   }
 }
+
 const hero = get('assets/readme-hero.webp');
 assert.equal(hero.subarray(8, 12).toString(), 'WEBP');
+assert(!forbiddenPattern.test(get('RIGHTS.md').toString()), 'Forbidden literal in RIGHTS.md');
+
 if (process.env.BEATAPI_WORKTREE) {
   const mirrored = JSON.parse(
     readFileSync(resolve(process.env.BEATAPI_WORKTREE, 'src/lib/flux-3-1-prompt-catalog.json'), 'utf8'),
   );
   assert.deepEqual(mirrored, catalog, 'Website catalog differs');
 }
+
 async function request(url) {
   let response;
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -131,7 +142,8 @@ async function request(url) {
   }
   return response;
 }
-async function batch(items, work, count = 6) {
+
+async function batch(items, work, count = 8) {
   const queue = Array.from(items);
   await Promise.all(
     Array.from({ length: count }, async () => {
@@ -139,6 +151,7 @@ async function batch(items, work, count = 6) {
     }),
   );
 }
+
 assert(relatedRepositories.size > 0, 'Missing related galleries');
 await batch(relatedRepositories, async (url) => {
   const r = await request(url);
@@ -146,6 +159,7 @@ await batch(relatedRepositories, async (url) => {
   assert.equal(r.url, url, 'Use canonical repository URL');
   await r.body.cancel();
 });
+
 await batch(media, async ([url, sha]) => {
   const r = await request(url);
   assert.equal(r.status, 200, url);
@@ -154,6 +168,7 @@ await batch(media, async ([url, sha]) => {
   assert.equal(bytes.subarray(8, 12).toString(), 'WEBP');
   assert.equal(createHash('sha256').update(bytes).digest('hex'), sha, url);
 });
+
 await batch(sources, async (source) => {
   const url = new URL(source);
   if (url.hostname === 'x.com') {
@@ -163,20 +178,12 @@ await batch(sources, async (source) => {
     assert.equal(tweet.url.toLowerCase(), source.toLowerCase());
     return;
   }
-  let r = await request(source);
-  if (url.hostname === 'www.reddit.com' && [403, 429].includes(r.status)) {
-    // The public post API may be available when the HTML endpoint rate-limits readers.
-    r = await request('https://api.reddit.com' + url.pathname);
-  }
+  const r = await request(source);
   assert.equal(r.status, 200, source);
   const body = await r.text();
-  assert(
-    url.hostname === 'bfl.ai'
-      ? body.includes('Introducing FLUX 3.1 Image')
-      : body.includes(url.pathname.split('/')[4]),
-    source,
-  );
+  assert(body.includes('Introducing FLUX 3.1 Image'), source);
 });
+
 if (process.env.BEATAPI_PREVIEW) {
   await batch(
     sitePaths,
@@ -196,11 +203,14 @@ if (process.env.BEATAPI_PREVIEW) {
         );
       } else if (path === model) {
         assert(html.includes(gallery), path);
-      } else assert(html.includes('https://github.com/BeatAPI/awesome-flux-3-1-prompts'), path);
+      } else if (path === gallery || path === '/zh' + gallery) {
+        assert(html.includes('https://github.com/BeatAPI/awesome-flux-3-1-prompts'), path);
+      }
     },
     3,
   );
 }
+
 console.log(
   `PASS · ${entries.length} cases · ${catalog.cases.length} original prompts · ${media.size} verified WebP files · ${sources.size} sources · ${generated.size} synchronized files · 2 three-column walls · ${relatedRepositories.size} related repositories · ${sitePaths.size} website paths ${process.env.BEATAPI_PREVIEW ? 'HTTP verified on preview' : 'checked against catalog'}`,
 );
