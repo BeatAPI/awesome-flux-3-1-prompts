@@ -96,10 +96,6 @@ for (const [file, content] of generated) {
       assert.match(url.pathname, /^\/BeatAPI\/awesome-[\w-]+$/);
       relatedRepositories.add(url.href);
     }
-    if (url.hostname === 'docs.beatapi.io') {
-      assert.equal(url.pathname, '/quick-guide', href);
-      assert.equal(url.search.slice(1), tracking, href);
-    }
     if (url.hostname === 'beatapi.io') {
       assert.equal(url.search.slice(1), tracking, href);
       const path = url.pathname.replace(/^\/zh\//, '/');
@@ -107,6 +103,7 @@ for (const [file, content] of generated) {
         path === model ||
           path === gallery ||
           path === pricing ||
+          url.pathname === '/docs/quick-guide' ||
           (path.startsWith(detail) && seenSlugs.has(path.slice(detail.length))),
         path,
       );
