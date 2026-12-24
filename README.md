@@ -4,7 +4,7 @@
 
 Browse 57 source-attributed **FLUX 3.1 Image** (BFL 4K generation & editing) examples, including 39 with complete original prompts — click any image to inspect paired inputs, masks, and outputs, curated by [BeatAPI](https://beatapi.io/flux-3-1-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts).
 
-**[Live Prompt Gallery](https://beatapi.io/flux-3-1-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[Use FLUX 3.1 API](https://beatapi.io/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[简体中文](README.zh-CN.md)** · **[BFL Release](https://bfl.ai/blog/flux-3-1)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/flux-3-1-api-photorealistic-ai-image-generator-editor)**
+**[Live Prompt Gallery](https://beatapi.io/flux-3-1-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[Use FLUX 3.1 API](https://beatapi.io/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[简体中文](README.zh-CN.md)** · **[BFL Release](https://bfl.ai/blog/flux-3-1)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/flux-3-1-api-photorealistic-ai-image-generator-editor)**
 
 [Masked editing (2)](#masked-editing) · [Instruction editing (15)](#instruction-editing) · [Reference control (9)](#reference-control) · [Typography (5)](#typography) · [Sequential villa edits (10)](#sequential-villa-edits) · [Photography (9)](#photography) · [Illustration and 3D (6)](#illustration-and-3d) · [Model comparison (1)](#model-comparison)
 
@@ -462,7 +462,7 @@ Browse 57 source-attributed **FLUX 3.1 Image** (BFL 4K generation & editing) exa
 
 ## About FLUX 3.1 Image & Contributing
 
-Black Forest Labs released FLUX 3.1 Image on December 3, 2026 with generation and editing up to 4K. Explore the [FLUX 3.1 Image API](https://beatapi.io/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts), [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts), and [API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts).
+Black Forest Labs released FLUX 3.1 Image on December 3, 2026 with generation and editing up to 4K. Explore the [FLUX 3.1 Image API](https://beatapi.io/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts), [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts), and [API Docs](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts).
 
 [Contribute](CONTRIBUTING.md) · [Rights and attribution](RIGHTS.md)
 

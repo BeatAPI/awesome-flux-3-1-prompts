@@ -4,7 +4,7 @@
 
 收录 57 个可溯源的 **FLUX 3.1 Image**（BFL 4K 生成与编辑）案例，其中 39 个附完整原始提示词；点击成图即可对照原图、蒙版与编辑结果，由 [BeatAPI](https://beatapi.io/zh/flux-3-1-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts) 整理托管。
 
-**[在线提示词画廊](https://beatapi.io/zh/flux-3-1-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[使用 FLUX 3.1 API](https://beatapi.io/zh/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[English](README.md)** · **[BFL 发布公告](https://bfl.ai/blog/flux-3-1)**
+**[在线提示词画廊](https://beatapi.io/zh/flux-3-1-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[使用 FLUX 3.1 API](https://beatapi.io/zh/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)** · **[English](README.md)** · **[BFL 发布公告](https://bfl.ai/blog/flux-3-1)**
 
 [蒙版编辑 (2)](#masked-editing) · [指令编辑 (15)](#instruction-editing) · [参考图控制 (9)](#reference-control) · [文字排版 (5)](#typography) · [别墅连续编辑 (10)](#sequential-villa-edits) · [摄影 (9)](#photography) · [插画与 3D (6)](#illustration-and-3d) · [跨模型对比 (1)](#model-comparison)
 
@@ -456,7 +456,7 @@
 
 ## 关于 FLUX 3.1 Image 与投稿
 
-Black Forest Labs 于 2026 年 12 月 3 日发布了支持最高 4K 生成与编辑的 FLUX 3.1 Image。查看 [FLUX 3.1 Image API](https://beatapi.io/zh/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)、[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts) 与 [API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)。
+Black Forest Labs 于 2026 年 12 月 3 日发布了支持最高 4K 生成与编辑的 FLUX 3.1 Image。查看 [FLUX 3.1 Image API](https://beatapi.io/zh/flux-3-1-image-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)、[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts) 与 [API 文档](https://beatapi.io/docs/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)。
 
 [提交案例](CONTRIBUTING.md) · [署名与使用权](RIGHTS.md)
 
