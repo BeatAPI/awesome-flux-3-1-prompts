@@ -6,7 +6,7 @@ Typography · 文字排版 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/translate-a-wooden-sign?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/translate-a-wooden-sign?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/c766201460d76c3bc6b654d47986a16593456c30a610fbc2d22da48caa65090a.webp" alt="The same wooden doorway sign translated to Come in, it's OPEN in matching fonts." width="800" />
 

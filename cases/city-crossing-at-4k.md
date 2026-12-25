@@ -6,7 +6,7 @@ Photography · 摄影 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/city-crossing-at-4k?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/city-crossing-at-4k?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/802e867ab8e8d81b46566652f67f42bb403b42a57a0d5db5614f917815c6b0f1.webp" alt="A man in a navy suit carrying a tan bag strides across a zebra crossing at a city intersection in low sun, past brick and stone buildings and a yellow taxi." width="800" />
 

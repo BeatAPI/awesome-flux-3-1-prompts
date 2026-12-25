@@ -6,7 +6,7 @@ Typography · 文字排版 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/closed-shop-window?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/closed-shop-window?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/cc3fec590b0f01d47cc73b059d4a0cbd2c30c70f5706ee89b1e7d95fcd819fcc.webp" alt="The same shop window sign now reading Sorry WE'RE CLOSED in matching lettering and colors." width="800" />
 

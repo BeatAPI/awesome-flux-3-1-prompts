@@ -6,7 +6,7 @@ Sequential villa edits · 别墅连续编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/dog-on-the-lawn?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/dog-on-the-lawn?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/aabe29c57c28e92b4d4f79a4c632c7a395d8d7b0914470daa0d4d2afea8c8214.webp" alt="A golden retriever now lies on the shaded grass." width="800" />
 

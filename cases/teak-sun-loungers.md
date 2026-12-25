@@ -6,7 +6,7 @@ Sequential villa edits · 别墅连续编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/teak-sun-loungers?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/teak-sun-loungers?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/1782970878032328dc6286e5f8c63669e7534ea03d58325c3cecefc4e376fd05.webp" alt="Two teak sun loungers with white cushions now stand on the lawn." width="800" />
 

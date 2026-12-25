@@ -6,7 +6,7 @@ Masked editing · 蒙版编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/alpine-jacket-and-beanie?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/alpine-jacket-and-beanie?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/5555f99b05b01dcbfc25dce6057c5023c0244adf9bab8621c57c7a79cc70a7a7.webp" alt="The same misty mountain scene with the grey beanie and corduroy jacket replaced by a burnt-orange ribbed beanie and matte-black hardshell jacket." width="800" />
 

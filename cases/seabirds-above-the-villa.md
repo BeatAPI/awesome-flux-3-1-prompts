@@ -6,7 +6,7 @@ Sequential villa edits · 别墅连续编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/seabirds-above-the-villa?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/seabirds-above-the-villa?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/43ed7a4db89051cb26634786108e3af37ea269abfca31942885235b7999ee0f6.webp" alt="Distant white seabirds now fly in a small V high in the sky." width="800" />
 

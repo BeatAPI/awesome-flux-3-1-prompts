@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/two-tone-cow?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/two-tone-cow?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/186eb8f95b456a92c7fe8d77da504e9e4d22fc41cb69d01a3d6394b0333368b6.webp" alt="The same cow with pale blue-gray fur and red-orange spots." width="800" />
 

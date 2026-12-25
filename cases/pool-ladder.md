@@ -6,7 +6,7 @@ Sequential villa edits · 别墅连续编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/pool-ladder?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/pool-ladder?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/249bc097b597d24caa7b604a9f9cc53bfdaccda4b5558e57f2f16099ea8cc679.webp" alt="A stainless steel ladder now leads into the pool." width="800" />
 

@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/pink-jelly-spheres?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/pink-jelly-spheres?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/63c623e0ec21d8d5e36b5fa1f2c4e9c79c0c63746192db5b6173c3e0f82059b4.webp" alt="The same cluster as glossy pink jelly spheres in clear film." width="800" />
 

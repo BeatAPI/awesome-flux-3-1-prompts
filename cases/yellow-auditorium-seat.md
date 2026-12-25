@@ -6,7 +6,7 @@ Masked editing · 蒙版编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/yellow-auditorium-seat?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/yellow-auditorium-seat?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/28c6a8c4451b3b1998ebae259c5bef816b9bd49d61da46a9fe9c3e025e5e5575.webp" alt="The same auditorium with only the masked seat turned bright yellow." width="800" />
 
