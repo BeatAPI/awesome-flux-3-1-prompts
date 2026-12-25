@@ -6,7 +6,7 @@ Sequential villa edits · 别墅连续编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/canvas-parasol?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/canvas-parasol?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/75d9de9d5dd59736eddfce532b0f0c8554713bb8ef010fe0a50389fc558e3983.webp" alt="A cream cantilevered umbrella now shades the loungers." width="800" />
 

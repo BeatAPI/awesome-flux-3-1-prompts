@@ -6,7 +6,7 @@ Reference control · 参考图控制 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/autumn-road-in-oil-paint?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/autumn-road-in-oil-paint?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/54a20a6cc4735d20a1eda41c8a14c55797d8000cfdc98bebfbb5e5a84a4e636b.webp" alt="The autumn road rendered in thick, swirling post-impressionist oil brushwork." width="800" />
 

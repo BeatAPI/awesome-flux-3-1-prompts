@@ -6,7 +6,7 @@ Reference control · 参考图控制 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/four-texture-handbag?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/four-texture-handbag?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/865c66d25cbf98b15059302ffa6dd52a427ea154c2e34b67d92e133be4a18660.webp" alt="A handbag made of four panels: two snakeskins, leopard print and parrot feathers." width="800" />
 

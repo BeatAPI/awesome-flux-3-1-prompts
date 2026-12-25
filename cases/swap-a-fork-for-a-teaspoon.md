@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `verbatim`
 
 Source / 来源 · [@ohren_ai](https://x.com/ohren_ai/status/2128821736762396939)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/swap-a-fork-for-a-teaspoon?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/swap-a-fork-for-a-teaspoon?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/17b2d4e4091478600f60214b978871e79606f88985463c282466334dcfc2559f.webp" alt="Swap a fork for a teaspoon — 2" width="800" />
 

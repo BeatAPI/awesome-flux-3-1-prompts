@@ -6,7 +6,7 @@ Reference control · 参考图控制 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/watermelon-fruit-bowl?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/watermelon-fruit-bowl?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/aaee11a4c45f60c0191fb6ef7b965d644769e50299a849a01ef1e24fa4e3cef6.webp" alt="A bowl of watermelon rind filled with strawberries, kiwi halves and blueberries." width="800" />
 

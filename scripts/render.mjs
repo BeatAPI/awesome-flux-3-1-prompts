@@ -9,7 +9,7 @@ export const gallery = '/flux-3-1-prompts';
 export const model = '/flux-3-1-image-api';
 export const pricing = '/pricing';
 export const detail = '/prompts/flux-3-1/';
-export const tracking = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts';
+export const tracking = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts';
 export const docsUrl = `https://beatapi.io/docs/quick-guide?${tracking}`;
 
 export function website(path) {

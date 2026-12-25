@@ -6,7 +6,7 @@ Typography · 文字排版 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/rewrite-a-night-billboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/rewrite-a-night-billboard?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/9fc3349df989d05975f7d6048bb68f67dbf4080bdaa8129740fc2ec4789b2620.webp" alt="The same night billboard now reading San Francisco, AI Weekend, Dec 25 Palo Alto with a red robot icon in the center." width="800" />
 

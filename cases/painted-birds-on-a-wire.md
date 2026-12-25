@@ -6,7 +6,7 @@ Reference control · 参考图控制 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/painted-birds-on-a-wire?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/painted-birds-on-a-wire?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/10dc6e4d2b82c86a2ed683068034bcc037198cee4c53c0960783e61f418933de.webp" alt="The four birds on a wire, painted in the same colorful style among tropical leaves." width="800" />
 

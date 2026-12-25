@@ -6,7 +6,7 @@ Reference control · 参考图控制 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/alpaca-in-a-bubble-bath?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/alpaca-in-a-bubble-bath?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/252a6cf8e5643aade910702ee40d287c249f848986cb41de308a6c4338044698.webp" alt="An alpaca in the bubble-filled clawfoot tub with a rubber duck on its head." width="800" />
 

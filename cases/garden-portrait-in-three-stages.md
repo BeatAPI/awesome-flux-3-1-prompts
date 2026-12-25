@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `creator-stated`
 
 Source / 来源 · [@Zimo41650079726](https://x.com/Zimo41650079726/status/2128657631715971469)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/garden-portrait-in-three-stages?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/garden-portrait-in-three-stages?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/8b395ab5194e63cdb18f835693f5099890fdb6a73136662e6e841e68b5551ddb.webp" alt="Garden portrait in three stages — 2" width="800" />
 

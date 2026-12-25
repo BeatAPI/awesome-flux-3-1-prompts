@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/winter-cabin?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/winter-cabin?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/acbef733dcfc34d3c60ef86a4e642deef51a9dcd8cbbce5c17931b2b107df0c9.webp" alt="The same cabin and fir trees under fresh snow." width="800" />
 

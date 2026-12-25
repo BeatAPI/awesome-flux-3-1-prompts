@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/alley-after-dark?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/alley-after-dark?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/6fcbfa21983f290a48041f57396441f9f9d64b7fa49bbd7de1de748082fc470a.webp" alt="The same alley at night with a glowing street lamp and warm lit windows." width="800" />
 

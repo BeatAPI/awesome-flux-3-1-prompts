@@ -6,7 +6,7 @@ Instruction editing · 指令编辑 · `official`
 
 Source / 来源 · [Black Forest Labs (@bfl_ai)](https://bfl.ai/blog/flux-3-1)
 
-[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/cocoa-with-whipped-cream?utm_source=github&utm_medium=readme&utm_campaign=awesome-flux-3-1-prompts)
+[BeatAPI case / 官网案例](https://beatapi.io/prompts/flux-3-1/cocoa-with-whipped-cream?utm_source=github&utm_medium=referral&utm_campaign=awesome-flux-3-1-prompts)
 
 <img src="https://cdn.beatapi.io/prompt-gallery/flux-3-1/e203b818e0abfa813540feacf7a1ca4e6ecbdc9bb50d2439be5c8bd9578996ea.webp" alt="The strainer is gone and the same glass holds hot cocoa with whipped cream, in the same light and setting." width="800" />
 
